@@ -1,0 +1,1058 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-08",
+  "canonicalOrigin": "https://ramascript.com",
+  "person": {
+    "name": "Ramanand Kumar",
+    "brand": "RamaScript",
+    "email": "ramanand.in7@gmail.com",
+    "location": "Buxar, Bihar, India",
+    "availability": "Remote worldwide",
+    "jobTitles": [
+      "AI Engineer",
+      "LLM Engineer",
+      "Flutter Developer",
+      "Mobile App Developer",
+      "Full-Stack Developer"
+    ],
+    "summary": "I build intelligent AI Agents & LLM Systems, high-performance Mobile Apps, and modern Web Platforms. Focused on practical AI that solves real problems — clean architecture, reliable delivery.",
+    "sameAs": [
+      "https://github.com/RamaScript",
+      "https://www.linkedin.com/in/ramanand-kumar/",
+      "https://x.com/RamaScript",
+      "https://www.youtube.com/@RamaScript",
+      "https://www.instagram.com/rama.script/",
+      "https://play.google.com/store/apps/developer?id=RamaScript"
+    ],
+    "metrics": [
+      {
+        "label": "Google Play Apps",
+        "value": "15+"
+      },
+      {
+        "label": "Shipped Projects",
+        "value": "20+"
+      },
+      {
+        "label": "AI Workflows Built",
+        "value": "10+"
+      },
+      {
+        "label": "Years Experience",
+        "value": "2+"
+      }
+    ],
+    "education": [
+      {
+        "degree": "BCA",
+        "fullName": "Bachelor of Computer Application",
+        "institution": "Allenhouse Business School, Kanpur",
+        "period": "2022–2025",
+        "url": "https://allenhouse.ac.in/",
+        "icon": "fas fa-code"
+      },
+      {
+        "degree": "I.Sc",
+        "fullName": "Intermediate of Science (PCM)",
+        "institution": "PC College, Buxar · BSEB Board",
+        "period": "2020–2022",
+        "url": "https://www.indcareer.com/bihar/buxar/p-c-college-buxar",
+        "icon": "fas fa-industry"
+      },
+      {
+        "degree": "10th",
+        "fullName": "NCERT Based Secondary",
+        "institution": "GP High School, Mahadah, Buxar · BSEB Board",
+        "period": "2019–2020",
+        "url": "https://secondary.biharboardonline.com/",
+        "icon": "fas fa-chart-bar"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "category": "AI Agents & RAG Workflows",
+      "description": "Autonomous LLM agents, vector search pipelines & custom chatbots",
+      "items": [
+        "OpenAI API",
+        "Claude API",
+        "Google Gemini",
+        "Hugging Face",
+        "MediaPipe",
+        "OpenCV"
+      ]
+    },
+    {
+      "category": "Mobile App Development",
+      "description": "High-performance cross-platform & native mobile applications",
+      "items": [
+        "Flutter",
+        "Dart",
+        "Native Android",
+        "BLoC / Cubit",
+        "Riverpod",
+        "Google Play Console"
+      ]
+    },
+    {
+      "category": "Web & Full-Stack",
+      "description": "Responsive, high-converting web applications & frontend systems",
+      "items": [
+        "React JS",
+        "TypeScript",
+        "JavaScript",
+        "Node.js",
+        "REST APIs",
+        "HTML5 / CSS3"
+      ]
+    },
+    {
+      "category": "Data Analysis & Python",
+      "description": "Automated data workflows, machine learning models & analytics",
+      "items": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "PyTorch",
+        "Scikit-Learn"
+      ]
+    },
+    {
+      "category": "Databases, Cloud & Tools",
+      "description": "Scalable data storage, cloud backends & dev infrastructure",
+      "items": [
+        "Firebase",
+        "Supabase",
+        "MySQL",
+        "SQLite",
+        "Git & GitHub",
+        "Postman",
+        "Figma"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "title": "AI Agents & Custom Chatbots",
+      "slug": "ai-agents-custom-chatbots",
+      "category": "Software",
+      "url": "https://ramascript.com/services/ai-agents-custom-chatbots/",
+      "markdownUrl": "https://ramascript.com/services/ai-agents-custom-chatbots.md",
+      "description": "Autonomous multi-step AI agents, intelligent customer support chatbots, and tool-calling LLM workflows built for real business productivity.",
+      "timeline": "2-4 weeks",
+      "features": [
+        "Autonomous Multi-Step Agents",
+        "OpenAI, Claude & Gemini APIs",
+        "WhatsApp & Web Chatbots",
+        "Function & Tool Calling",
+        "Multi-Turn Conversation Memory",
+        "Webhook & CRM Integration"
+      ]
+    },
+    {
+      "title": "RAG Integration & Knowledge Engines",
+      "slug": "rag-integration-knowledge-engines",
+      "category": "Software",
+      "url": "https://ramascript.com/services/rag-integration-knowledge-engines/",
+      "markdownUrl": "https://ramascript.com/services/rag-integration-knowledge-engines.md",
+      "description": "Grounding LLMs with your private business documents, PDFs, and databases using Retrieval-Augmented Generation (RAG) and high-speed vector search.",
+      "timeline": "2-4 weeks",
+      "features": [
+        "Retrieval-Augmented Generation (RAG)",
+        "Vector Embeddings & Search",
+        "Document Parsing (PDFs, Docs, Sheets)",
+        "Vector Databases (Pinecone / Chroma / pgvector)",
+        "Source Citation Tracking",
+        "Zero-Hallucination Guardrails"
+      ]
+    },
+    {
+      "title": "Mobile App Development",
+      "slug": "mobile-app-development",
+      "category": "Software",
+      "url": "https://ramascript.com/services/mobile-app-development/",
+      "markdownUrl": "https://ramascript.com/services/mobile-app-development.md",
+      "description": "High-performance cross-platform Flutter and native Android applications built with clean architecture, offline-first data, and 60fps responsiveness.",
+      "timeline": "3-6 weeks",
+      "features": [
+        "Flutter & Dart (iOS & Android)",
+        "Native Android (Kotlin / Java)",
+        "BLoC & Riverpod State Management",
+        "Google Play Console Setup",
+        "Firebase & Cloud Integration",
+        "Payment Gateways & Push Alerts"
+      ]
+    },
+    {
+      "title": "Full-Stack Web Engineering",
+      "slug": "full-stack-web-engineering",
+      "category": "Software",
+      "url": "https://ramascript.com/services/full-stack-web-engineering/",
+      "markdownUrl": "https://ramascript.com/services/full-stack-web-engineering.md",
+      "description": "Modern web platforms, client dashboards, and custom SaaS products built with React, Node.js, and scalable cloud databases.",
+      "timeline": "2-5 weeks",
+      "features": [
+        "React JS & TypeScript",
+        "Node.js & Express REST APIs",
+        "Database Architecture (Supabase / MySQL)",
+        "Responsive Mobile-First UI",
+        "JWT Auth & Security",
+        "Cloud Hosting & Fast Loading"
+      ]
+    },
+    {
+      "title": "Data Analysis & Python Automation",
+      "slug": "data-analysis-python-automation",
+      "category": "Software",
+      "url": "https://ramascript.com/services/data-analysis-python-automation/",
+      "markdownUrl": "https://ramascript.com/services/data-analysis-python-automation.md",
+      "description": "Automated data pipelines, web scrapers, data cleaning workflows, and analytics reporting designed to eliminate manual spreadsheet bottlenecks.",
+      "timeline": "1-3 weeks",
+      "features": [
+        "Python Data Pipelines (ETL)",
+        "Automated Web Scraping",
+        "Data Cleaning with Pandas & NumPy",
+        "Automated Excel & PDF Reports",
+        "Scheduled Cloud Automation",
+        "Interactive Analytics Dashboards"
+      ]
+    },
+    {
+      "title": "1-on-1 Full-Stack & Mobile Mentorship",
+      "slug": "1-on-1-full-stack-mobile-mentorship",
+      "category": "Mentorship",
+      "url": "https://ramascript.com/services/1-on-1-full-stack-mobile-mentorship/",
+      "markdownUrl": "https://ramascript.com/services/1-on-1-full-stack-mobile-mentorship.md",
+      "description": "Direct personalized 1-on-1 coaching for aspiring developers looking to master Flutter, React, Python, or Modern System Architecture through practical real-world projects.",
+      "timeline": "Flexible Sprints",
+      "features": [
+        "1-on-1 Live Code Reviews",
+        "Flutter & Full-Stack Roadmaps",
+        "Real Portfolio Project Guidance",
+        "DSA & Technical Interview Prep",
+        "Clean Architecture & Best Practices",
+        "Direct Doubt Resolution"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Student Sahayak",
+      "slug": "student-sahayak",
+      "category": "client",
+      "url": "https://ramascript.com/projects/student-sahayak/",
+      "markdownUrl": "https://ramascript.com/projects/student-sahayak.md",
+      "result": "Live on Play Store",
+      "description": "A comprehensive student management app built for an educational institution. Features include schedule management, syllabus tracking, admin panel, notifications, and Google Sign-In.",
+      "playStore": "https://play.google.com/store/apps/details?id=com.sachin.studentsahayak",
+      "webLink": "https://www.studentsahayak.in/",
+      "github": null,
+      "techStack": [
+        "flutter",
+        "firebase",
+        "googleplayconsole"
+      ]
+    },
+    {
+      "title": "USH Online Academy",
+      "slug": "ush-online-academy",
+      "category": "client",
+      "url": "https://ramascript.com/projects/ush-online-academy/",
+      "markdownUrl": "https://ramascript.com/projects/ush-online-academy.md",
+      "result": "SaaS e-learning platform · Delivered in 15 days",
+      "description": "A complete e-learning SaaS platform built for online course selling, student management, video-based learning, and secure payments. Designed to help the academy manage digital education professionally from one platform.",
+      "playStore": null,
+      "webLink": "https://ushonline.netlify.app/",
+      "github": null,
+      "techStack": [
+        "reactjs",
+        "firebase",
+        "razorpay"
+      ]
+    },
+    {
+      "title": "Pro Route",
+      "slug": "pro-route",
+      "category": "client",
+      "url": "https://ramascript.com/projects/pro-route/",
+      "markdownUrl": "https://ramascript.com/projects/pro-route.md",
+      "result": "AI dashcam & fleet security website",
+      "description": "A professional business website built for ProRoute, an AI-powered vehicle surveillance and fleet security brand. Presents Rakshak dashcam features, GPS tracking, live view, driver safety alerts, incident evidence capture, and transport management solutions.",
+      "playStore": null,
+      "webLink": "https://proroute.in/",
+      "github": null,
+      "techStack": [
+        "html5",
+        "css3",
+        "reactjs"
+      ]
+    },
+    {
+      "title": "FLEET TRACK",
+      "slug": "fleet-track",
+      "category": "client",
+      "url": "https://ramascript.com/projects/fleet-track/",
+      "markdownUrl": "https://ramascript.com/projects/fleet-track.md",
+      "result": "GPS fleet tracking business website",
+      "description": "A business website for Fleet Track, a GPS vehicle tracking company offering fleet tracking, goods locator, GPS locks, and fleet management solutions. The platform presents tracking services, business benefits, and contact information.",
+      "playStore": null,
+      "webLink": "https://www.fleettracktz.com/",
+      "github": null,
+      "techStack": [
+        "html5",
+        "css3",
+        "reactjs"
+      ]
+    },
+    {
+      "title": "Fitlix",
+      "slug": "fitlix",
+      "category": "client",
+      "url": "https://ramascript.com/projects/fitlix/",
+      "markdownUrl": "https://ramascript.com/projects/fitlix.md",
+      "result": "Closed testing on Play Console",
+      "description": "A fitness-focused mobile app built for workout tracking, gym-related features, and user fitness engagement. Currently under closed testing on Google Play with full AI posture analysis integration.",
+      "playStore": "https://play.google.com/store/apps/details?id=com.acube.fitlix",
+      "webLink": null,
+      "github": null,
+      "techStack": [
+        "flutter",
+        "firebase",
+        "googleplayconsole"
+      ]
+    },
+    {
+      "title": "Kalsharp Dosh Trimbakeshwar",
+      "slug": "kalsharp-dosh-trimbakeshwar",
+      "category": "client",
+      "url": "https://ramascript.com/projects/kalsharp-dosh-trimbakeshwar/",
+      "markdownUrl": "https://ramascript.com/projects/kalsharp-dosh-trimbakeshwar.md",
+      "result": "Spiritual services business website",
+      "description": "A premium business platform built for spiritual and astrology services in Mumbai and Nashik. Focuses on client trust, presenting services clearly, and encouraging engagement through a professional and culturally aligned design.",
+      "playStore": null,
+      "webLink": "https://kalsharpdoshtrimbkeshwar.vercel.app/",
+      "github": null,
+      "techStack": [
+        "html5",
+        "css3",
+        "javascript"
+      ]
+    },
+    {
+      "title": "S.K. Construction",
+      "slug": "s-k-construction",
+      "category": "client",
+      "url": "https://ramascript.com/projects/s-k-construction/",
+      "markdownUrl": "https://ramascript.com/projects/s-k-construction.md",
+      "result": "Corporate website · Delivered in 10 days",
+      "description": "A high-performance corporate website built for a heavy piling machinery business in Kanpur. Showcases complex machinery, construction capabilities, and project expertise in a clean, business-focused layout.",
+      "playStore": null,
+      "webLink": "https://sk-mauve.vercel.app/",
+      "github": null,
+      "techStack": [
+        "html5",
+        "css3",
+        "javascript"
+      ]
+    },
+    {
+      "title": "Brain Rot Meter",
+      "slug": "brain-rot-meter",
+      "category": "personal",
+      "url": "https://ramascript.com/projects/brain-rot-meter/",
+      "markdownUrl": "https://ramascript.com/projects/brain-rot-meter.md",
+      "result": "Live on Play Store · Tracks doomscrolling in real-time",
+      "description": "An Android app that tracks how many short-form videos (Reels & Shorts) you watch each day. Features a dynamic brain mascot that visually 'fries' as your scroll count increases, platform-specific stats, and a floating overlay — all with zero data collection using Android's Accessibility API.",
+      "playStore": "https://play.google.com/store/apps/details?id=com.ramascript.brainrotmeter",
+      "webLink": "https://ramascript.com/brain-rot-meter/",
+      "github": null,
+      "techStack": [
+        "flutter",
+        "googleplayconsole",
+        "firebase"
+      ]
+    },
+    {
+      "title": "MirrorPop",
+      "slug": "mirrorpop",
+      "category": "personal",
+      "url": "https://ramascript.com/projects/mirrorpop/",
+      "markdownUrl": "https://ramascript.com/projects/mirrorpop.md",
+      "result": "Live on Play Store · Privacy-first lock screen mirror",
+      "description": "A privacy-first Android lock screen mirror app that gives you instant front-camera preview, quick selfies, and glanceable checks — with the screen locked. No accounts, no cloud storage, no setup required. Just tap, glance, go.",
+      "playStore": "https://play.google.com/store/apps/developer?id=RamaScript",
+      "webLink": "https://mirrorpop.ramascript.com/",
+      "github": null,
+      "techStack": [
+        "flutter",
+        "googleplayconsole"
+      ]
+    },
+    {
+      "title": "Shake Torch",
+      "slug": "shake-torch",
+      "category": "personal",
+      "url": "https://ramascript.com/projects/shake-torch/",
+      "markdownUrl": "https://ramascript.com/projects/shake-torch.md",
+      "result": "Closed testing on Play Console",
+      "description": "An Android flashlight utility that activates your torch with a single wrist shake — even with the screen off. Uses gravity-filtered accelerometer detection with adjustable sensitivity, pocket detection, and sub-700ms response time. No accounts, no data collection.",
+      "playStore": "https://play.google.com/store/apps/details?id=com.ramascript.shaketorch",
+      "webLink": "https://ramascript.com/shake-torch/",
+      "github": null,
+      "techStack": [
+        "flutter",
+        "googleplayconsole"
+      ]
+    },
+    {
+      "title": "Allen Connect",
+      "slug": "allen-connect",
+      "category": "personal",
+      "url": "https://ramascript.com/projects/allen-connect/",
+      "markdownUrl": "https://ramascript.com/projects/allen-connect.md",
+      "result": "Used by Allenhouse College students & alumni",
+      "description": "An Android app built for Allenhouse College that connects students, alumni, and professors. Supports networking, mentorship, event updates, and job opportunities within a single platform.",
+      "playStore": null,
+      "webLink": "https://ramascript.github.io/AllenConnect/",
+      "github": "https://github.com/RamaScript/Allen-Connect",
+      "techStack": [
+        "java",
+        "xml",
+        "firebase",
+        "gemini",
+        "webrtc"
+      ]
+    },
+    {
+      "title": "Money Mirror",
+      "slug": "money-mirror",
+      "category": "personal",
+      "url": "https://ramascript.com/projects/money-mirror/",
+      "markdownUrl": "https://ramascript.com/projects/money-mirror.md",
+      "result": "Live on Play Store · 4.5★ rating",
+      "description": "A Flutter expense tracker app with budget insights, category charts, and financial reports. Helps users stay on top of their spending with a clean, intuitive UI and real-time analytics.",
+      "playStore": "https://play.google.com/store/apps/details?id=com.ramascript.money_mirror",
+      "webLink": "https://ramascript.github.io/money-mirror_web/",
+      "github": null,
+      "techStack": [
+        "flutter",
+        "googleplayconsole"
+      ]
+    },
+    {
+      "title": "Math Grind",
+      "slug": "math-grind",
+      "category": "personal",
+      "url": "https://ramascript.com/projects/math-grind/",
+      "markdownUrl": "https://ramascript.com/projects/math-grind.md",
+      "result": "Gamified math practice app",
+      "description": "A competitive math practice app with Training Mode (Easy/Medium/Hard), Race Mode, leaderboards, and Firebase-backed progress tracking. Built with Flutter and Riverpod for high performance.",
+      "playStore": "https://play.google.com/store/apps/details?id=com.ramascript.math_grind&hl=en_ZA",
+      "webLink": "https://ramascript.github.io/math-grind/",
+      "github": null,
+      "techStack": [
+        "flutter",
+        "firebase"
+      ]
+    },
+    {
+      "title": "Shadow Talk",
+      "slug": "shadow-talk",
+      "category": "personal",
+      "url": "https://ramascript.com/projects/shadow-talk/",
+      "markdownUrl": "https://ramascript.com/projects/shadow-talk.md",
+      "result": "Anonymous chat — privacy-first",
+      "description": "An anonymous chat Android app that lets users communicate freely without revealing their identity. Provides a safe environment for honest conversations with end-to-end privacy.",
+      "playStore": null,
+      "webLink": null,
+      "github": "https://github.com/RamaScript/ShadowTalk/",
+      "techStack": [
+        "java",
+        "xml",
+        "firebase"
+      ]
+    },
+    {
+      "title": "Retro Games",
+      "slug": "retro-games",
+      "category": "personal",
+      "url": "https://ramascript.com/projects/retro-games/",
+      "markdownUrl": "https://ramascript.com/projects/retro-games.md",
+      "result": "6 classic games in one app",
+      "description": "An Android app that brings classic retro games in a modern interface, plus a chat feature for users to share gaming experiences.",
+      "playStore": "https://play.google.com/store/apps/details?id=com.ramascript.retro_games&hl=en_ZA",
+      "webLink": "https://ramascript.github.io/retro-games/",
+      "github": "https://github.com/RamaScript/Retro-Games",
+      "techStack": [
+        "java",
+        "xml"
+      ]
+    },
+    {
+      "title": "Algo Layers",
+      "slug": "algo-layers",
+      "category": "personal",
+      "url": "https://ramascript.com/projects/algo-layers/",
+      "markdownUrl": "https://ramascript.com/projects/algo-layers.md",
+      "result": "Live on Play Store",
+      "description": "A learning-focused Android app designed to help students understand programming concepts, algorithms, and logic-building topics in a structured way.",
+      "playStore": "https://play.google.com/store/apps/details?id=com.ramascript.algolayer",
+      "webLink": null,
+      "github": null,
+      "techStack": [
+        "flutter",
+        "firebase",
+        "googleplayconsole"
+      ]
+    },
+    {
+      "title": "Donee",
+      "slug": "donee",
+      "category": "personal",
+      "url": "https://ramascript.com/projects/donee/",
+      "markdownUrl": "https://ramascript.com/projects/donee.md",
+      "result": "Live on Play Store",
+      "description": "A productivity and task-management app built to help users organise daily work, track tasks, and stay consistent with a clean mobile-first experience.",
+      "playStore": "https://play.google.com/store/apps/details?id=com.ramascript.donee",
+      "webLink": null,
+      "github": null,
+      "techStack": [
+        "flutter",
+        "firebase",
+        "googleplayconsole"
+      ]
+    },
+    {
+      "title": "Gita Bodh",
+      "slug": "gita-bodh",
+      "category": "personal",
+      "url": "https://ramascript.com/projects/gita-bodh/",
+      "markdownUrl": "https://ramascript.com/projects/gita-bodh.md",
+      "result": "Closed testing on Play Console",
+      "description": "A spiritual learning app based on Bhagavad Gita content, built with a clean reading experience and mobile-friendly interface for daily wisdom and reflection.",
+      "playStore": "https://play.google.com/store/apps/details?id=com.ramascript.gitabodh",
+      "webLink": null,
+      "github": null,
+      "techStack": [
+        "flutter",
+        "firebase",
+        "googleplayconsole"
+      ]
+    },
+    {
+      "title": "Neon Calc",
+      "slug": "neon-calc",
+      "category": "personal",
+      "url": "https://ramascript.com/projects/neon-calc/",
+      "markdownUrl": "https://ramascript.com/projects/neon-calc.md",
+      "result": "Live on Play Store",
+      "description": "A stylish calculator app with a neon-themed interface, built to deliver quick calculations with a modern and minimal Android experience.",
+      "playStore": "https://play.google.com/store/apps/details?id=com.ramascript.neoncalc",
+      "webLink": null,
+      "github": null,
+      "techStack": [
+        "flutter",
+        "googleplayconsole"
+      ]
+    },
+    {
+      "title": "Reviso",
+      "slug": "reviso",
+      "category": "personal",
+      "url": "https://ramascript.com/projects/reviso/",
+      "markdownUrl": "https://ramascript.com/projects/reviso.md",
+      "result": "Closed testing on Play Console",
+      "description": "A spaced-repetition and active-recall learning app that helps students revise topics at the right time, track weak areas, and build consistent study habits.",
+      "playStore": "https://play.google.com/store/apps/details?id=com.ramascript.reviso",
+      "webLink": null,
+      "github": null,
+      "techStack": [
+        "flutter",
+        "firebase",
+        "googleplayconsole"
+      ]
+    },
+    {
+      "title": "ADB King",
+      "slug": "adb-king",
+      "category": "personal",
+      "url": "https://ramascript.com/projects/adb-king/",
+      "markdownUrl": "https://ramascript.com/projects/adb-king.md",
+      "result": "Desktop utility for Android developers",
+      "description": "A cross-platform desktop tool designed to simplify common ADB operations for Android developers — manage devices, run commands, inspect apps, and perform debugging through a clean GUI.",
+      "playStore": null,
+      "webLink": null,
+      "github": "https://github.com/RamaScript/ADB-KING",
+      "techStack": [
+        "python",
+        "qt"
+      ]
+    },
+    {
+      "title": "Type Race",
+      "slug": "type-race",
+      "category": "mini",
+      "url": "https://ramascript.com/projects/type-race/",
+      "markdownUrl": "https://ramascript.com/projects/type-race.md",
+      "result": "Real-time multiplayer typing race game",
+      "description": "A real-time multiplayer typing race game built with vanilla JavaScript and Firebase. Create or join rooms, race with up to 5 players, track live progress, chat in the lobby, and view WPM, accuracy, mistakes, and rankings.",
+      "playStore": null,
+      "webLink": "https://ramascript.github.io/type-race/",
+      "github": "https://github.com/RamaScript/type-race",
+      "techStack": [
+        "html5",
+        "css3",
+        "javascript",
+        "firebase"
+      ]
+    },
+    {
+      "title": "Shadow Draw",
+      "slug": "shadow-draw",
+      "category": "mini",
+      "url": "https://ramascript.com/projects/shadow-draw/",
+      "markdownUrl": "https://ramascript.com/projects/shadow-draw.md",
+      "result": "Real-time hand gesture air drawing system",
+      "description": "A browser-based computer vision project that lets users draw in the air using hand gestures captured through a webcam. Built with MediaPipe Hands, HTML5 Canvas, and WebRTC with pinch-to-draw, fist-clear, and undo/redo.",
+      "playStore": null,
+      "webLink": "https://ramascript.github.io/shadow-draw/",
+      "github": "https://github.com/RamaScript/shadow-draw",
+      "techStack": [
+        "html5",
+        "css3",
+        "javascript",
+        "mediapipe"
+      ]
+    },
+    {
+      "title": "PasteBoard",
+      "slug": "pasteboard",
+      "category": "mini",
+      "url": "https://ramascript.com/projects/pasteboard/",
+      "markdownUrl": "https://ramascript.com/projects/pasteboard.md",
+      "result": "Instant real-time text sharing web app",
+      "description": "A lightweight real-time text sharing web app. Create pads, auto-save text to Firebase Firestore, and share content instantly using a 4-digit code or direct link. No login required.",
+      "playStore": null,
+      "webLink": "https://ramascript.github.io/copy-paste/",
+      "github": "https://github.com/RamaScript/copy-paste",
+      "techStack": [
+        "html5",
+        "css3",
+        "javascript",
+        "firebase"
+      ]
+    },
+    {
+      "title": "Fitlix AI Trainer",
+      "slug": "fitlix-ai-trainer",
+      "category": "mini",
+      "url": "https://ramascript.com/projects/fitlix-ai-trainer/",
+      "markdownUrl": "https://ramascript.com/projects/fitlix-ai-trainer.md",
+      "result": "Real-time AI workout posture analysis system",
+      "description": "A camera-based AI workout trainer built with MediaPipe Pose. Detects body posture in real time, counts only valid reps, rejects incorrect ones, and provides voice feedback for exercises like push-ups, squats, pull-ups, and more.",
+      "playStore": null,
+      "webLink": "https://ramascript.github.io/gym-ai/",
+      "github": "https://github.com/RamaScript/gym-ai",
+      "techStack": [
+        "html5",
+        "css3",
+        "javascript",
+        "mediapipe"
+      ]
+    },
+    {
+      "title": "Rama Quiz",
+      "slug": "rama-quiz",
+      "category": "mini",
+      "url": "https://ramascript.com/projects/rama-quiz/",
+      "markdownUrl": "https://ramascript.com/projects/rama-quiz.md",
+      "result": "Web quiz app · Multi-subject",
+      "description": "A web-based quiz app with multiple subjects and instant scoring. Built to sharpen JavaScript and DOM manipulation skills.",
+      "playStore": null,
+      "webLink": "https://ramascript.github.io/Rama-Quiz/",
+      "github": "https://github.com/RamaScript/Rama-Quiz",
+      "techStack": [
+        "html5",
+        "css3",
+        "javascript"
+      ]
+    },
+    {
+      "title": "Rama Fitness",
+      "slug": "rama-fitness",
+      "category": "mini",
+      "url": "https://ramascript.com/projects/rama-fitness/",
+      "markdownUrl": "https://ramascript.com/projects/rama-fitness.md",
+      "result": "Modern responsive gym website",
+      "description": "A modern, responsive fitness website for Rama Fitness, Chandigarh. Showcases gym programs, expert trainers, membership plans, and strong call-to-action sections with a bold fitness-focused design.",
+      "playStore": null,
+      "webLink": "https://ramascript.github.io/gym/",
+      "github": "https://github.com/RamaScript/gym",
+      "techStack": [
+        "html5",
+        "css3"
+      ]
+    },
+    {
+      "title": "Institute Course Portal",
+      "slug": "institute-course-portal",
+      "category": "mini",
+      "url": "https://ramascript.com/projects/institute-course-portal/",
+      "markdownUrl": "https://ramascript.com/projects/institute-course-portal.md",
+      "result": "Static course syllabus explorer",
+      "description": "A course syllabus explorer for Ramascript with a landing page, course cards, hash-based routing, sidebar module navigation, and JSON-driven syllabus content supporting C/C++ and Python modules.",
+      "playStore": null,
+      "webLink": "https://ramascript.github.io/institute/",
+      "github": "https://github.com/RamaScript/institute",
+      "techStack": [
+        "html5",
+        "css3",
+        "javascript"
+      ]
+    },
+    {
+      "title": "FitCore - Gym Website",
+      "slug": "fitcore-gym-website",
+      "category": "demo",
+      "url": "https://ramascript.com/projects/fitcore-gym-website/",
+      "markdownUrl": "https://ramascript.com/projects/fitcore-gym-website.md",
+      "result": "Fitness & gym website",
+      "description": "A modern gym and fitness website built for AARVJS, featuring workout programs, membership plans, trainer profiles, and a bold fitness-focused design.",
+      "playStore": null,
+      "webLink": "https://gym-aarvjs.vercel.app/",
+      "github": null,
+      "techStack": [
+        "html5",
+        "css3",
+        "javascript"
+      ]
+    },
+    {
+      "title": "PrimEdge Academy",
+      "slug": "primedge-academy",
+      "category": "demo",
+      "url": "https://ramascript.com/projects/primedge-academy/",
+      "markdownUrl": "https://ramascript.com/projects/primedge-academy.md",
+      "result": "Coaching & education website",
+      "description": "A professional coaching institute website built for AARVJS, showcasing courses, faculty, schedules, and student resources with a clean and engaging layout.",
+      "playStore": null,
+      "webLink": "https://couchingaarvjs.vercel.app/",
+      "github": null,
+      "techStack": [
+        "html5",
+        "css3",
+        "javascript"
+      ]
+    },
+    {
+      "title": "Glamour Studio - Salon",
+      "slug": "glamour-studio-salon",
+      "category": "demo",
+      "url": "https://ramascript.com/projects/glamour-studio-salon/",
+      "markdownUrl": "https://ramascript.com/projects/glamour-studio-salon.md",
+      "result": "Salon & beauty services website",
+      "description": "A stylish salon website built for AARVJS, featuring service menus, pricing, booking information, and gallery sections with a sleek visual design.",
+      "playStore": null,
+      "webLink": "https://salonaarvjs.vercel.app/",
+      "github": null,
+      "techStack": [
+        "html5",
+        "css3",
+        "javascript"
+      ]
+    },
+    {
+      "title": "CarePlus - Clinic",
+      "slug": "careplus-clinic",
+      "category": "demo",
+      "url": "https://ramascript.com/projects/careplus-clinic/",
+      "markdownUrl": "https://ramascript.com/projects/careplus-clinic.md",
+      "result": "Clinic & healthcare website",
+      "description": "A clean and professional clinic website built for AARVJS, featuring doctor profiles, services, appointment booking, and health information sections.",
+      "playStore": null,
+      "webLink": "https://clinic-website-aarvjs.vercel.app/",
+      "github": null,
+      "techStack": [
+        "html5",
+        "css3",
+        "javascript"
+      ]
+    },
+    {
+      "title": "Bright Future - School",
+      "slug": "bright-future-school",
+      "category": "demo",
+      "url": "https://ramascript.com/projects/bright-future-school/",
+      "markdownUrl": "https://ramascript.com/projects/bright-future-school.md",
+      "result": "School & education website",
+      "description": "A vibrant school website built for AARVJS, featuring academics, admissions, events, gallery, and parent resources with a child-friendly design.",
+      "playStore": null,
+      "webLink": "https://school-website-aarvjs.vercel.app/",
+      "github": null,
+      "techStack": [
+        "html5",
+        "css3",
+        "javascript"
+      ]
+    },
+    {
+      "title": "TravelVista",
+      "slug": "travelvista",
+      "category": "demo",
+      "url": "https://ramascript.com/projects/travelvista/",
+      "markdownUrl": "https://ramascript.com/projects/travelvista.md",
+      "result": "Travel & tourism website",
+      "description": "A visually immersive travel website showcasing destinations, tour packages, travel guides, and booking options with stunning imagery and smooth navigation.",
+      "playStore": null,
+      "webLink": "https://travelvista-website.vercel.app/",
+      "github": null,
+      "techStack": [
+        "html5",
+        "css3",
+        "javascript"
+      ]
+    },
+    {
+      "title": "The Sizzling Plate",
+      "slug": "the-sizzling-plate",
+      "category": "demo",
+      "url": "https://ramascript.com/projects/the-sizzling-plate/",
+      "markdownUrl": "https://ramascript.com/projects/the-sizzling-plate.md",
+      "result": "Restaurant & dining website",
+      "description": "A mouth-watering restaurant website featuring menu displays, ambiance gallery, reservation booking, location info, and a delicious visual experience.",
+      "playStore": null,
+      "webLink": "https://thesizzlingplate.vercel.app/",
+      "github": null,
+      "techStack": [
+        "html5",
+        "css3",
+        "javascript"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Pankaj Kumar Asnani",
+      "role": "Founder — Pro Route",
+      "text": "The Pro Route website is exactly what we needed. It's sleek, professional, and perfectly showcases our AI dashcam technology. Highly recommend for any business looking for a premium web presence."
+    },
+    {
+      "name": "Toufiq",
+      "role": "Fleet Track — Tanzania, East Africa",
+      "text": "Ramanand created a modern and trustworthy website for Fleet Track. The design clearly explains our GPS tracking, goods locator, and fleet solutions, giving our business an elevated global presence."
+    },
+    {
+      "name": "Abhinav Yadav",
+      "role": "App Owner — Fitlix",
+      "text": "Working with Ramanand on the Fitlix app was effortless. He's a skilled Flutter developer who understands clean architecture and 60fps performance. The app is fast, looks great, and our users love it."
+    },
+    {
+      "name": "श्री आयुषाचार्य गुरुजी",
+      "role": "Director — Spiritual Services",
+      "text": "Ramanand built a beautiful and culturally aligned website for our spiritual services (Kalsharp Dosh Trimbakeshwar). He was patient with our requirements and delivered a product that truly represents our brand."
+    },
+    {
+      "name": "Vikram Singh",
+      "role": "CEO — S.K. Construction",
+      "text": "Delivered a high-performance corporate website in just 10 days! Ramanand's speed and engineering quality are exceptional. The site has greatly improved our inbound client inquiries."
+    },
+    {
+      "name": "Sarvendra",
+      "role": "Founder — USH Online Academy",
+      "text": "The SaaS e-learning platform Ramanand built for us is top-notch. It handles course sales, student management, and payments flawlessly. A complete end-to-end solution delivered ahead of schedule."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Who is Ramanand Kumar (RamaScript) and what does he specialize in?",
+      "answer": "Ramanand Kumar, also known as RamaScript, is an AI Engineer, Flutter Mobile App Developer, and Full-Stack Web Developer based in Bihar, India, working remotely worldwide. With 2+ years of hands-on engineering experience, 15+ apps published on the Google Play Store, and 20+ shipped client and personal projects, he builds LLM-powered AI agents, Retrieval-Augmented Generation (RAG) knowledge engines, cross-platform Flutter and native Android apps, and React/Node.js web platforms."
+    },
+    {
+      "question": "What AI engineering and LLM services can I hire Ramanand Kumar for?",
+      "answer": "You can hire Ramanand Kumar for autonomous multi-step AI agents using OpenAI GPT-4o, Anthropic Claude, and Google Gemini tool calling; custom WhatsApp and web customer-support chatbots with conversation memory; and private RAG (Retrieval-Augmented Generation) knowledge engines built with vector embeddings and Pinecone, ChromaDB, or pgvector with source citations and zero-hallucination prompt guardrails."
+    },
+    {
+      "question": "Does Ramanand build Flutter and Android apps including Google Play Store publishing?",
+      "answer": "Yes. Ramanand develops production cross-platform iOS and Android applications using Flutter and Dart with BLoC/Cubit or Riverpod state management, as well as native Android apps in Java/Kotlin. Every mobile engagement can include Firebase or Supabase integration, offline SQLite/Hive caching, Razorpay/Stripe payments, Google Play Console setup, policy compliance, release management, and 30 days of post-launch maintenance."
+    },
+    {
+      "question": "What are the typical delivery timelines for freelance projects?",
+      "answer": "Standard delivery windows depend on scope: Data Analysis & Python ETL Automation scripts typically ship in 1–3 weeks; AI Agents, Custom Chatbots, and RAG Knowledge Engines take 2–4 weeks; Full-Stack Web Platforms (React, Node.js, REST APIs, cloud hosting) take 2–5 weeks; and full Mobile App Development in Flutter or Native Android takes 3–6 weeks. Fast corporate sites such as S.K. Construction (10 days) and SaaS platforms such as USH Online Academy (15 days) have shipped on accelerated sprint schedules."
+    },
+    {
+      "question": "How does Ramanand ensure data privacy for AI RAG systems and utility apps?",
+      "answer": "For enterprise RAG knowledge engines, proprietary PDFs, manuals, and databases stay isolated inside your vector store with strict prompt boundaries and zero third-party model retraining, and answers include exact source citations. For consumer Android utilities like Brain Rot Meter and MirrorPop, features run locally on-device with zero accounts, zero cloud storage, and zero personal data collection."
+    },
+    {
+      "question": "Does Ramanand offer 1-on-1 developer mentorship?",
+      "answer": "Yes. Ramanand offers flexible 1-on-1 mentorship sprints for beginner-to-intermediate developers covering Flutter, React, Python, clean architecture, DSA interview preparation, and end-to-end portfolio project building including Google Play Store release workflows."
+    },
+    {
+      "question": "How can I contact or hire Ramanand Kumar for a project?",
+      "answer": "You can send a project inquiry through the contact form on https://ramascript.com/contact/, email directly at ramanand.in7@gmail.com, or connect via LinkedIn at https://www.linkedin.com/in/ramanand-kumar/. Inquiries receive a direct developer response within 24 hours."
+    }
+  ],
+  "blog": [
+    {
+      "title": "How to Design Zero-Hallucination RAG Pipelines for Private Business Documents",
+      "slug": "production-rag-architecture-pinecone-chromadb-pgvector",
+      "category": "AI Engineering",
+      "url": "https://ramascript.com/blog/production-rag-architecture-pinecone-chromadb-pgvector/",
+      "markdownUrl": "https://ramascript.com/blog/production-rag-architecture-pinecone-chromadb-pgvector.md",
+      "datePublished": "2026-10-15",
+      "dateModified": "2026-12-08",
+      "wordCount": 450,
+      "tags": [
+        "RAG",
+        "Vector Databases",
+        "Pinecone",
+        "ChromaDB",
+        "pgvector",
+        "LLM Engineering"
+      ],
+      "description": "A practical engineering blueprint for Retrieval-Augmented Generation (RAG): document chunking, Pinecone vs. ChromaDB vs. pgvector tradeoffs, re-ranking, source citations, and strict prompt guardrails."
+    },
+    {
+      "title": "From Basic Chatbots to Autonomous AI Agents: Tool Calling, Memory & Token Optimization",
+      "slug": "ai-agents-tool-calling-openai-claude-gemini",
+      "category": "AI Engineering",
+      "url": "https://ramascript.com/blog/ai-agents-tool-calling-openai-claude-gemini/",
+      "markdownUrl": "https://ramascript.com/blog/ai-agents-tool-calling-openai-claude-gemini.md",
+      "datePublished": "2026-10-18",
+      "dateModified": "2026-12-08",
+      "wordCount": 308,
+      "tags": [
+        "AI Agents",
+        "OpenAI API",
+        "Claude API",
+        "Gemini API",
+        "Tool Calling",
+        "Chatbots"
+      ],
+      "description": "How to architect reliable multi-step AI agents with OpenAI, Anthropic Claude, and Google Gemini using structured JSON outputs, function calling, memory management, and safe human handoff."
+    },
+    {
+      "title": "Privacy-First Android Engineering: Lessons from Brain Rot Meter, MirrorPop, and Shake Torch",
+      "slug": "building-zero-data-android-apps-accessibility-camera-sensors",
+      "category": "Mobile Engineering",
+      "url": "https://ramascript.com/blog/building-zero-data-android-apps-accessibility-camera-sensors/",
+      "markdownUrl": "https://ramascript.com/blog/building-zero-data-android-apps-accessibility-camera-sensors.md",
+      "datePublished": "2026-10-20",
+      "dateModified": "2026-12-08",
+      "wordCount": 274,
+      "tags": [
+        "Android",
+        "Flutter",
+        "Privacy",
+        "Google Play",
+        "Accessibility API",
+        "Sensors"
+      ],
+      "description": "Inside the architecture of three privacy-first Android utilities built without user accounts or cloud tracking: Accessibility API reel counting, lock-screen camera preview, and sub-700ms accelerometer gesture detection."
+    },
+    {
+      "title": "Shipping 15+ Flutter Apps to Google Play Store: Clean Architecture, BLoC/Riverpod & Release Checklist",
+      "slug": "flutter-clean-architecture-bloc-riverpod-play-store",
+      "category": "Flutter & Mobile",
+      "url": "https://ramascript.com/blog/flutter-clean-architecture-bloc-riverpod-play-store/",
+      "markdownUrl": "https://ramascript.com/blog/flutter-clean-architecture-bloc-riverpod-play-store.md",
+      "datePublished": "2026-10-22",
+      "dateModified": "2026-12-08",
+      "wordCount": 278,
+      "tags": [
+        "Flutter",
+        "Dart",
+        "BLoC",
+        "Riverpod",
+        "Clean Architecture",
+        "Google Play Console"
+      ],
+      "description": "Lessons from building and publishing 15+ Flutter and Android apps including Student Sahayak, Money Mirror, Math Grind, and Fitlix: modular folders, state management, offline caching, and Play Console readiness."
+    },
+    {
+      "title": "Real-Time Computer Vision in the Browser with MediaPipe, HTML5 Canvas, and WebRTC",
+      "slug": "realtime-computer-vision-browser-mediapipe-webrtc",
+      "category": "Computer Vision & AI",
+      "url": "https://ramascript.com/blog/realtime-computer-vision-browser-mediapipe-webrtc/",
+      "markdownUrl": "https://ramascript.com/blog/realtime-computer-vision-browser-mediapipe-webrtc.md",
+      "datePublished": "2026-10-24",
+      "dateModified": "2026-12-08",
+      "wordCount": 208,
+      "tags": [
+        "MediaPipe",
+        "Computer Vision",
+        "WebRTC",
+        "HTML5 Canvas",
+        "JavaScript"
+      ],
+      "description": "How Fitlix AI Trainer and Shadow Draw run real-time pose rep validation and hand-gesture air drawing directly inside a browser with zero backend GPU inference cost."
+    },
+    {
+      "title": "Engineering Fast Full-Stack Client Platforms: Lessons from USH Online Academy & Pro Route",
+      "slug": "full-stack-saas-delivery-react-firebase-razorpay",
+      "category": "Full-Stack Web",
+      "url": "https://ramascript.com/blog/full-stack-saas-delivery-react-firebase-razorpay/",
+      "markdownUrl": "https://ramascript.com/blog/full-stack-saas-delivery-react-firebase-razorpay.md",
+      "datePublished": "2026-10-26",
+      "dateModified": "2026-12-08",
+      "wordCount": 178,
+      "tags": [
+        "React",
+        "TypeScript",
+        "Firebase",
+        "Razorpay",
+        "SaaS",
+        "Full-Stack"
+      ],
+      "description": "How to scope, build, and launch production web platforms and SaaS portals rapidly using React, TypeScript, Firebase/Supabase, REST APIs, and Razorpay checkout."
+    },
+    {
+      "title": "Eliminating Manual Spreadsheet Bottlenecks with Python, Pandas, and Automated Reporting",
+      "slug": "python-etl-automation-replacing-manual-spreadsheets",
+      "category": "Data & Automation",
+      "url": "https://ramascript.com/blog/python-etl-automation-replacing-manual-spreadsheets/",
+      "markdownUrl": "https://ramascript.com/blog/python-etl-automation-replacing-manual-spreadsheets.md",
+      "datePublished": "2026-11-02",
+      "dateModified": "2026-12-08",
+      "wordCount": 149,
+      "tags": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "ETL",
+        "Web Scraping",
+        "Automation"
+      ],
+      "description": "Practical patterns for replacing repetitive CSV/Excel work with resilient Python ETL pipelines, data cleaning with Pandas & NumPy, and scheduled PDF/Excel reports."
+    },
+    {
+      "title": "Technical SEO, AI/GEO (llms.txt), and 100/100 Core Web Vitals on GitHub Pages",
+      "slug": "technical-seo-and-geo-for-developer-portfolios",
+      "category": "Web Performance & SEO",
+      "url": "https://ramascript.com/blog/technical-seo-and-geo-for-developer-portfolios/",
+      "markdownUrl": "https://ramascript.com/blog/technical-seo-and-geo-for-developer-portfolios.md",
+      "datePublished": "2026-11-12",
+      "dateModified": "2026-12-08",
+      "wordCount": 221,
+      "tags": [
+        "Technical SEO",
+        "GEO",
+        "llms.txt",
+        "JSON-LD",
+        "Core Web Vitals",
+        "GitHub Pages"
+      ],
+      "description": "How ramascript.com pairs static HTML prerendering, @graph JSON-LD structured data, WebP optimization, inline SVG icons, and llms.txt / Markdown mirrors to excel in Google Search and AI answer engines."
+    }
+  ],
+  "routes": {
+    "home": "https://ramascript.com/",
+    "about": "https://ramascript.com/about/",
+    "projects": "https://ramascript.com/projects/",
+    "services": "https://ramascript.com/services/",
+    "blog": "https://ramascript.com/blog/",
+    "contact": "https://ramascript.com/contact/",
+    "llmsTxt": "https://ramascript.com/llms.txt",
+    "llmsFullTxt": "https://ramascript.com/llms-full.txt"
+  }
+}

@@ -1,0 +1,962 @@
+{
+  "images": {
+    "res/images/opt/hero-280.webp": {
+      "width": 280,
+      "height": 306,
+      "bytes": 5774
+    },
+    "res/images/opt/hero-580.webp": {
+      "width": 580,
+      "height": 634,
+      "bytes": 15590
+    },
+    "res/images/opt/avatar-72.webp": {
+      "width": 72,
+      "height": 72,
+      "bytes": 1124
+    },
+    "res/images/opt/about-420.webp": {
+      "width": 420,
+      "height": 552,
+      "bytes": 18200
+    },
+    "res/images/opt/about-640.webp": {
+      "width": 640,
+      "height": 840,
+      "bytes": 32664
+    },
+    "res/images/opt/projects/Calc-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 7826
+    },
+    "res/images/opt/projects/Calc.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 19126
+    },
+    "res/images/opt/projects/CarePlus_logo-160.webp": {
+      "width": 160,
+      "height": 125,
+      "bytes": 1802
+    },
+    "res/images/opt/projects/CarePlus_logo.webp": {
+      "width": 280,
+      "height": 218,
+      "bytes": 3974
+    },
+    "res/images/opt/projects/ProRouteLogo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 2736
+    },
+    "res/images/opt/projects/ProRouteLogo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 4878
+    },
+    "res/images/opt/projects/Retro_games-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 7744
+    },
+    "res/images/opt/projects/Retro_games.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 17472
+    },
+    "res/images/opt/projects/adb_king_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 3128
+    },
+    "res/images/opt/projects/adb_king_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 5490
+    },
+    "res/images/opt/projects/algo_layers_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 3328
+    },
+    "res/images/opt/projects/algo_layers_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 7688
+    },
+    "res/images/opt/projects/allen_logo_png-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 9966
+    },
+    "res/images/opt/projects/allen_logo_png.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 19772
+    },
+    "res/images/opt/projects/brain-rot-meter-160.webp": {
+      "width": 158,
+      "height": 160,
+      "bytes": 15366
+    },
+    "res/images/opt/projects/brain-rot-meter.webp": {
+      "width": 277,
+      "height": 280,
+      "bytes": 31198
+    },
+    "res/images/opt/projects/bright_logo-160.webp": {
+      "width": 160,
+      "height": 134,
+      "bytes": 1416
+    },
+    "res/images/opt/projects/bright_logo.webp": {
+      "width": 280,
+      "height": 234,
+      "bytes": 3158
+    },
+    "res/images/opt/projects/donee_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 10718
+    },
+    "res/images/opt/projects/donee_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 20892
+    },
+    "res/images/opt/projects/fircore_logo-160.webp": {
+      "width": 160,
+      "height": 77,
+      "bytes": 1332
+    },
+    "res/images/opt/projects/fircore_logo.webp": {
+      "width": 280,
+      "height": 134,
+      "bytes": 2264
+    },
+    "res/images/opt/projects/fitlix_ai_trainer_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 4120
+    },
+    "res/images/opt/projects/fitlix_ai_trainer_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 8700
+    },
+    "res/images/opt/projects/fitlix_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 1418
+    },
+    "res/images/opt/projects/fitlix_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 2910
+    },
+    "res/images/opt/projects/fleet_track-160.webp": {
+      "width": 160,
+      "height": 53,
+      "bytes": 2366
+    },
+    "res/images/opt/projects/fleet_track.webp": {
+      "width": 160,
+      "height": 53,
+      "bytes": 2366
+    },
+    "res/images/opt/projects/gita_bodh_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 4520
+    },
+    "res/images/opt/projects/gita_bodh_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 9330
+    },
+    "res/images/opt/projects/institute_course_portal_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 2426
+    },
+    "res/images/opt/projects/institute_course_portal_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 4458
+    },
+    "res/images/opt/projects/kalsharp_dosh_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 7994
+    },
+    "res/images/opt/projects/kalsharp_dosh_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 17160
+    },
+    "res/images/opt/projects/math_grind_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 1620
+    },
+    "res/images/opt/projects/math_grind_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 2984
+    },
+    "res/images/opt/projects/mirror-pop-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 2688
+    },
+    "res/images/opt/projects/mirror-pop.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 4742
+    },
+    "res/images/opt/projects/money_mirror_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 6036
+    },
+    "res/images/opt/projects/money_mirror_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 12112
+    },
+    "res/images/opt/projects/music-payer-160.webp": {
+      "width": 160,
+      "height": 124,
+      "bytes": 5266
+    },
+    "res/images/opt/projects/music-payer.webp": {
+      "width": 280,
+      "height": 216,
+      "bytes": 11654
+    },
+    "res/images/opt/projects/neon_calc_logo-160.webp": {
+      "width": 145,
+      "height": 160,
+      "bytes": 5486
+    },
+    "res/images/opt/projects/neon_calc_logo.webp": {
+      "width": 254,
+      "height": 280,
+      "bytes": 11538
+    },
+    "res/images/opt/projects/pasteboard_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 3164
+    },
+    "res/images/opt/projects/pasteboard_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 6030
+    },
+    "res/images/opt/projects/primedge_logo-160.webp": {
+      "width": 160,
+      "height": 109,
+      "bytes": 1816
+    },
+    "res/images/opt/projects/primedge_logo.webp": {
+      "width": 280,
+      "height": 191,
+      "bytes": 3958
+    },
+    "res/images/opt/projects/rama_fitness_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 6046
+    },
+    "res/images/opt/projects/rama_fitness_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 12006
+    },
+    "res/images/opt/projects/rama_quiz-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 3516
+    },
+    "res/images/opt/projects/rama_quiz.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 7844
+    },
+    "res/images/opt/projects/ramacart-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 9976
+    },
+    "res/images/opt/projects/ramacart.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 22182
+    },
+    "res/images/opt/projects/rest_logo-160.webp": {
+      "width": 160,
+      "height": 134,
+      "bytes": 1428
+    },
+    "res/images/opt/projects/rest_logo.webp": {
+      "width": 280,
+      "height": 235,
+      "bytes": 3408
+    },
+    "res/images/opt/projects/reviso_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 2422
+    },
+    "res/images/opt/projects/reviso_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 4186
+    },
+    "res/images/opt/projects/salon_logo-160.webp": {
+      "width": 160,
+      "height": 81,
+      "bytes": 1024
+    },
+    "res/images/opt/projects/salon_logo.webp": {
+      "width": 280,
+      "height": 142,
+      "bytes": 2190
+    },
+    "res/images/opt/projects/shadow_draw_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 2888
+    },
+    "res/images/opt/projects/shadow_draw_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 5704
+    },
+    "res/images/opt/projects/shadow_talk-160.webp": {
+      "width": 156,
+      "height": 160,
+      "bytes": 3770
+    },
+    "res/images/opt/projects/shadow_talk.webp": {
+      "width": 273,
+      "height": 280,
+      "bytes": 6750
+    },
+    "res/images/opt/projects/shake-torch-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 2588
+    },
+    "res/images/opt/projects/shake-torch.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 4734
+    },
+    "res/images/projects/simon-game-logo.svg": {
+      "width": 2500,
+      "height": 2500,
+      "bytes": 3462
+    },
+    "res/images/opt/projects/sk_construction_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 2798
+    },
+    "res/images/opt/projects/sk_construction_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 5156
+    },
+    "res/images/opt/projects/student_sahayak_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 5266
+    },
+    "res/images/opt/projects/student_sahayak_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 11124
+    },
+    "res/images/opt/projects/type_race_logo-160.webp": {
+      "width": 160,
+      "height": 160,
+      "bytes": 2064
+    },
+    "res/images/opt/projects/type_race_logo.webp": {
+      "width": 280,
+      "height": 280,
+      "bytes": 3560
+    },
+    "res/images/opt/projects/ush_online_academy_logo-160.webp": {
+      "width": 160,
+      "height": 124,
+      "bytes": 7034
+    },
+    "res/images/opt/projects/ush_online_academy_logo.webp": {
+      "width": 280,
+      "height": 216,
+      "bytes": 12626
+    },
+    "res/images/opt/projects/wallet-160.webp": {
+      "width": 160,
+      "height": 120,
+      "bytes": 4398
+    },
+    "res/images/opt/projects/wallet.webp": {
+      "width": 280,
+      "height": 210,
+      "bytes": 8392
+    },
+    "res/images/opt/projects/wanderlux_logo-160.webp": {
+      "width": 160,
+      "height": 118,
+      "bytes": 1252
+    },
+    "res/images/opt/projects/wanderlux_logo.webp": {
+      "width": 280,
+      "height": 207,
+      "bytes": 2426
+    },
+    "res/images/opt/logos/DSA.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 4982
+    },
+    "res/images/opt/logos/android.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 2046
+    },
+    "res/images/opt/logos/androidios.webp": {
+      "width": 64,
+      "height": 51,
+      "bytes": 1098
+    },
+    "res/images/opt/logos/androidiosflutter.webp": {
+      "width": 64,
+      "height": 29,
+      "bytes": 1818
+    },
+    "res/images/opt/logos/androidstudio.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 2048
+    },
+    "res/images/opt/logos/aws.webp": {
+      "width": 64,
+      "height": 43,
+      "bytes": 3238
+    },
+    "res/images/logo/bloc.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 302
+    },
+    "res/images/opt/logos/bootstrap.webp": {
+      "width": 64,
+      "height": 51,
+      "bytes": 1506
+    },
+    "res/images/opt/logos/c.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 1900
+    },
+    "res/images/logo/claude.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 305
+    },
+    "res/images/opt/logos/cn.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 3336
+    },
+    "res/images/opt/logos/cpp.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 2174
+    },
+    "res/images/opt/logos/css3.webp": {
+      "width": 64,
+      "height": 53,
+      "bytes": 2252
+    },
+    "res/images/logo/dart.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 1536
+    },
+    "res/images/logo/dataanalysis.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 380
+    },
+    "res/images/logo/datascience.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 261
+    },
+    "res/images/opt/logos/dbms.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 5612
+    },
+    "res/images/opt/logos/desktop.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 2156
+    },
+    "res/images/opt/logos/django.webp": {
+      "width": 64,
+      "height": 29,
+      "bytes": 816
+    },
+    "res/images/logo/figma.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 1108
+    },
+    "res/images/opt/logos/firebase.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 1760
+    },
+    "res/images/logo/flutter.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 9431
+    },
+    "res/images/logo/gemini.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 27794
+    },
+    "res/images/opt/logos/git.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 1706
+    },
+    "res/images/opt/logos/github.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 974
+    },
+    "res/images/logo/googlegemini.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 401
+    },
+    "res/images/logo/googleplayconsole.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 1072
+    },
+    "res/images/opt/logos/html5.webp": {
+      "width": 64,
+      "height": 53,
+      "bytes": 1862
+    },
+    "res/images/logo/huggingface.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 530
+    },
+    "res/images/opt/logos/java.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 2448
+    },
+    "res/images/opt/logos/javascript.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 886
+    },
+    "res/images/logo/mediapipe.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 556
+    },
+    "res/images/logo/mediapipe_si.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 70
+    },
+    "res/images/opt/logos/mysql.webp": {
+      "width": 64,
+      "height": 33,
+      "bytes": 2028
+    },
+    "res/images/opt/logos/node.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 2926
+    },
+    "res/images/opt/logos/nodejs.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 2018
+    },
+    "res/images/logo/numpy.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 790
+    },
+    "res/images/opt/logos/oops.webp": {
+      "width": 64,
+      "height": 63,
+      "bytes": 1260
+    },
+    "res/images/logo/openai.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 1585
+    },
+    "res/images/logo/opencv.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 1325
+    },
+    "res/images/opt/logos/os.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 4396
+    },
+    "res/images/logo/pandas.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 354
+    },
+    "res/images/opt/logos/php.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 1972
+    },
+    "res/images/opt/logos/postman.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 1812
+    },
+    "res/images/opt/logos/python.webp": {
+      "width": 64,
+      "height": 63,
+      "bytes": 2288
+    },
+    "res/images/logo/pytorch.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 466
+    },
+    "res/images/opt/logos/qt.webp": {
+      "width": 64,
+      "height": 46,
+      "bytes": 1478
+    },
+    "res/images/logo/razorpay.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 253
+    },
+    "res/images/opt/logos/reactjs.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 3680
+    },
+    "res/images/logo/restapis.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 14535
+    },
+    "res/images/logo/scikitlearn.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 4955
+    },
+    "res/images/opt/logos/se.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 2970
+    },
+    "res/images/logo/sqlite.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 2422
+    },
+    "res/images/opt/logos/supabase.webp": {
+      "width": 62,
+      "height": 64,
+      "bytes": 1606
+    },
+    "res/images/logo/tensorflow.svg": {
+      "width": 24,
+      "height": 24,
+      "bytes": 300
+    },
+    "res/images/opt/logos/terminal.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 652
+    },
+    "res/images/opt/logos/tkin.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 1808
+    },
+    "res/images/opt/logos/typescript.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 1260
+    },
+    "res/images/opt/logos/uiux.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 1844
+    },
+    "res/images/opt/logos/vscode.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 1858
+    },
+    "res/images/opt/logos/web.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 2398
+    },
+    "res/images/opt/logos/webrtc.webp": {
+      "width": 54,
+      "height": 64,
+      "bytes": 2672
+    },
+    "res/images/opt/logos/xml.webp": {
+      "width": 64,
+      "height": 64,
+      "bytes": 952
+    },
+    "res/images/opt/certificates/Course-completion/Data-engineering-big-data.webp": {
+      "width": 800,
+      "height": 533,
+      "bytes": 22052
+    },
+    "res/images/opt/certificates/Co-curricular/Digital_productivity.webp": {
+      "width": 800,
+      "height": 618,
+      "bytes": 26654
+    },
+    "res/images/opt/certificates/Course-completion/guvi_chatgpt.webp": {
+      "width": 800,
+      "height": 533,
+      "bytes": 20176
+    },
+    "res/images/opt/certificates/Course-completion/guvi_pygame.webp": {
+      "width": 800,
+      "height": 533,
+      "bytes": 21894
+    },
+    "res/images/opt/certificates/Co-curricular/Brainteaser.webp": {
+      "width": 1200,
+      "height": 874,
+      "bytes": 73310
+    },
+    "res/images/opt/certificates/Co-curricular/exb-24.webp": {
+      "width": 1200,
+      "height": 880,
+      "bytes": 70382
+    },
+    "res/images/opt/certificates/Course-completion/ll-C.webp": {
+      "width": 1200,
+      "height": 927,
+      "bytes": 35868
+    },
+    "res/images/opt/certificates/Course-completion/ll-Career-skills-SD.webp": {
+      "width": 1200,
+      "height": 927,
+      "bytes": 37350
+    },
+    "res/images/opt/certificates/Course-completion/ll-ECMAScript.webp": {
+      "width": 1200,
+      "height": 927,
+      "bytes": 31374
+    },
+    "res/images/opt/certificates/Course-completion/ll-HTML.webp": {
+      "width": 1200,
+      "height": 927,
+      "bytes": 28034
+    },
+    "res/images/opt/certificates/Course-completion/ll-JavaScript.webp": {
+      "width": 1200,
+      "height": 927,
+      "bytes": 29212
+    },
+    "res/images/opt/certificates/Course-completion/ll-Learning-PHP.webp": {
+      "width": 1200,
+      "height": 927,
+      "bytes": 26230
+    },
+    "res/images/opt/certificates/Course-completion/ll-Programming-Foundation.webp": {
+      "width": 1200,
+      "height": 927,
+      "bytes": 31570
+    },
+    "res/images/opt/certificates/Course-completion/ll-Search-Teachniques-for-web-developers.webp": {
+      "width": 1200,
+      "height": 927,
+      "bytes": 32880
+    },
+    "res/images/opt/certificates/Course-completion/ll-c-exam.webp": {
+      "width": 1200,
+      "height": 927,
+      "bytes": 51310
+    },
+    "res/images/opt/certificates/Extra-curricular/Energy-Literacy.webp": {
+      "width": 707,
+      "height": 494,
+      "bytes": 31782
+    },
+    "res/images/opt/certificates/Course-completion/ll-css.webp": {
+      "width": 1200,
+      "height": 927,
+      "bytes": 29678
+    },
+    "res/images/opt/certificates/Course-completion/ll-python-tkinter.webp": {
+      "width": 1200,
+      "height": 927,
+      "bytes": 32656
+    },
+    "res/images/opt/certificates/Extra-curricular/AllenTalk.webp": {
+      "width": 1200,
+      "height": 841,
+      "bytes": 67180
+    },
+    "res/images/opt/certificates/Extra-curricular/yoga-pledge.webp": {
+      "width": 783,
+      "height": 523,
+      "bytes": 43838
+    },
+    "res/images/opt/certificates/Extra-curricular/ideate-24.webp": {
+      "width": 1200,
+      "height": 864,
+      "bytes": 66054
+    },
+    "res/images/opt/certificates/Extra-curricular/voluteer-exuberance-23.webp": {
+      "width": 1200,
+      "height": 877,
+      "bytes": 82600
+    },
+    "res/images/opt/certificates/Hackthons/Tech-expo.webp": {
+      "width": 1200,
+      "height": 886,
+      "bytes": 74204
+    },
+    "res/images/opt/certificates/Hackthons/battle-with-bytes.webp": {
+      "width": 1200,
+      "height": 878,
+      "bytes": 73700
+    },
+    "res/images/opt/certificates/Hackthons/allentech-hackthon.webp": {
+      "width": 1200,
+      "height": 830,
+      "bytes": 102974
+    },
+    "res/images/opt/certificates/Hackthons/codefuse.webp": {
+      "width": 1200,
+      "height": 877,
+      "bytes": 65968
+    },
+    "res/images/opt/certificates/Trainings/IBM-Cloud.webp": {
+      "width": 800,
+      "height": 619,
+      "bytes": 21736
+    },
+    "res/images/opt/certificates/Hackthons/iskon-hackathon.webp": {
+      "width": 1200,
+      "height": 900,
+      "bytes": 73338
+    },
+    "res/images/opt/certificates/Trainings/IBM-data-science.webp": {
+      "width": 800,
+      "height": 619,
+      "bytes": 22062
+    },
+    "res/images/opt/certificates/Hackthons/web-rachita.webp": {
+      "width": 1200,
+      "height": 892,
+      "bytes": 69266
+    },
+    "res/images/opt/certificates/Hackthons/tech-present.webp": {
+      "width": 1200,
+      "height": 864,
+      "bytes": 80870
+    },
+    "res/images/opt/certificates/Trainings/IS-full-stack-training.webp": {
+      "width": 1200,
+      "height": 849,
+      "bytes": 43636
+    },
+    "res/images/opt/certificates/Trainings/NPTEL-python.webp": {
+      "width": 1200,
+      "height": 849,
+      "bytes": 65002
+    },
+    "res/images/opt/certificates/Trainings/hackerrank-python-basic.webp": {
+      "width": 1200,
+      "height": 900,
+      "bytes": 176674
+    },
+    "res/images/opt/certificates/internship/IS-Web-dev-internship.webp": {
+      "width": 1200,
+      "height": 1697,
+      "bytes": 64216
+    },
+    "res/images/opt/certificates/Trainings/lits-full-stack.webp": {
+      "width": 1200,
+      "height": 1587,
+      "bytes": 146972
+    },
+    "res/images/og-image.jpg": {
+      "width": 1200,
+      "height": 630,
+      "bytes": 71514
+    }
+  },
+  "certificates": {
+    "res/images/certficates/Co-curricular/Brainteaser.jpg": "res/images/opt/certificates/Co-curricular/Brainteaser.webp",
+    "res/images/certficates/Co-curricular/Digital_productivity.jpg": "res/images/opt/certificates/Co-curricular/Digital_productivity.webp",
+    "res/images/certficates/Co-curricular/exb-24.jpg": "res/images/opt/certificates/Co-curricular/exb-24.webp",
+    "res/images/certficates/Course-completion/Data-engineering-big-data.jpg": "res/images/opt/certificates/Course-completion/Data-engineering-big-data.webp",
+    "res/images/certficates/Course-completion/guvi_chatgpt.jpg": "res/images/opt/certificates/Course-completion/guvi_chatgpt.webp",
+    "res/images/certficates/Course-completion/guvi_pygame.jpg": "res/images/opt/certificates/Course-completion/guvi_pygame.webp",
+    "res/images/certficates/Course-completion/ll-C.jpg": "res/images/opt/certificates/Course-completion/ll-C.webp",
+    "res/images/certficates/Course-completion/ll-Career-skills-SD.jpg": "res/images/opt/certificates/Course-completion/ll-Career-skills-SD.webp",
+    "res/images/certficates/Course-completion/ll-ECMAScript.jpg": "res/images/opt/certificates/Course-completion/ll-ECMAScript.webp",
+    "res/images/certficates/Course-completion/ll-HTML.jpg": "res/images/opt/certificates/Course-completion/ll-HTML.webp",
+    "res/images/certficates/Course-completion/ll-JavaScript.jpg": "res/images/opt/certificates/Course-completion/ll-JavaScript.webp",
+    "res/images/certficates/Course-completion/ll-Learning-PHP.jpg": "res/images/opt/certificates/Course-completion/ll-Learning-PHP.webp",
+    "res/images/certficates/Course-completion/ll-Programming-Foundation.jpg": "res/images/opt/certificates/Course-completion/ll-Programming-Foundation.webp",
+    "res/images/certficates/Course-completion/ll-Search-Teachniques-for-web-developers.jpg": "res/images/opt/certificates/Course-completion/ll-Search-Teachniques-for-web-developers.webp",
+    "res/images/certficates/Course-completion/ll-c-exam.jpg": "res/images/opt/certificates/Course-completion/ll-c-exam.webp",
+    "res/images/certficates/Course-completion/ll-css.jpg": "res/images/opt/certificates/Course-completion/ll-css.webp",
+    "res/images/certficates/Course-completion/ll-python-tkinter.jpg": "res/images/opt/certificates/Course-completion/ll-python-tkinter.webp",
+    "res/images/certficates/Extra-curricular/AllenTalk.jpg": "res/images/opt/certificates/Extra-curricular/AllenTalk.webp",
+    "res/images/certficates/Extra-curricular/Energy-Literacy.jpg": "res/images/opt/certificates/Extra-curricular/Energy-Literacy.webp",
+    "res/images/certficates/Extra-curricular/ideate-24.jpg": "res/images/opt/certificates/Extra-curricular/ideate-24.webp",
+    "res/images/certficates/Extra-curricular/voluteer-exuberance-23.jpg": "res/images/opt/certificates/Extra-curricular/voluteer-exuberance-23.webp",
+    "res/images/certficates/Extra-curricular/yoga-pledge.jpg": "res/images/opt/certificates/Extra-curricular/yoga-pledge.webp",
+    "res/images/certficates/Hackthons/Tech-expo.jpg": "res/images/opt/certificates/Hackthons/Tech-expo.webp",
+    "res/images/certficates/Hackthons/allentech-hackthon.jpg": "res/images/opt/certificates/Hackthons/allentech-hackthon.webp",
+    "res/images/certficates/Hackthons/battle-with-bytes.jpg": "res/images/opt/certificates/Hackthons/battle-with-bytes.webp",
+    "res/images/certficates/Hackthons/codefuse.jpg": "res/images/opt/certificates/Hackthons/codefuse.webp",
+    "res/images/certficates/Hackthons/iskon-hackathon.jpg": "res/images/opt/certificates/Hackthons/iskon-hackathon.webp",
+    "res/images/certficates/Hackthons/tech-present.jpg": "res/images/opt/certificates/Hackthons/tech-present.webp",
+    "res/images/certficates/Hackthons/web-rachita.jpg": "res/images/opt/certificates/Hackthons/web-rachita.webp",
+    "res/images/certficates/Trainings/IBM-Cloud.jpg": "res/images/opt/certificates/Trainings/IBM-Cloud.webp",
+    "res/images/certficates/Trainings/IBM-data-science.jpg": "res/images/opt/certificates/Trainings/IBM-data-science.webp",
+    "res/images/certficates/Trainings/IS-full-stack-training.jpg": "res/images/opt/certificates/Trainings/IS-full-stack-training.webp",
+    "res/images/certficates/Trainings/NPTEL-python.jpg": "res/images/opt/certificates/Trainings/NPTEL-python.webp",
+    "res/images/certficates/Trainings/hackerrank python basic.png": "res/images/opt/certificates/Trainings/hackerrank-python-basic.webp",
+    "res/images/certficates/Trainings/lits-full-stack.jpg": "res/images/opt/certificates/Trainings/lits-full-stack.webp",
+    "res/images/certficates/internship/IS-Web-dev-internship.jpg": "res/images/opt/certificates/internship/IS-Web-dev-internship.webp"
+  }
+}

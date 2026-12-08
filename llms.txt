@@ -1,60 +1,69 @@
-# Ramanand Kumar — AI Engineer & Flutter Developer
-> https://ramascript.com
+# Ramanand Kumar (RamaScript) — AI Engineer & Flutter Developer
 
-Ramanand Kumar (also known as RamaScript) is an AI Engineer and Flutter Developer based in Bihar, India, actively transitioning into applied AI engineering. He builds LLM-powered agents, RAG (Retrieval-Augmented Generation) systems, and intelligent chatbots, alongside high-performance Flutter mobile apps and full-stack web platforms.
+> Ramanand Kumar (RamaScript) is an AI Engineer, Flutter Mobile App Developer, and Full-Stack Web Developer based in Buxar, Bihar, India (remote worldwide). He builds production LLM agents, RAG (Retrieval-Augmented Generation) pipelines, cross-platform Flutter & Android apps (15+ published on Google Play), and full-stack React/Node.js platforms.
 
-## Identity
+## Primary Pages
 
-- Full name: Ramanand Kumar
-- Known as: RamaScript, Rama Script, ramanand.in7
-- Website: https://ramascript.com
-- GitHub: https://github.com/RamaScript
-- LinkedIn: https://www.linkedin.com/in/ramanand-kumar/
-- Twitter / X: https://x.com/RamaScript
-- Email: ramanand.in7@gmail.com
-- Location: Bihar, India (Remote-available worldwide)
+- [Portfolio Home](https://ramascript.com/index.md): Complete overview, featured client projects, technical skills, services, client reviews, education, FAQ, and contact details.
+- [About & Credentials](https://ramascript.com/about.md): Engineering background, work principles, education (BCA, I.Sc, 10th), and 20 verified hackathon & training certificates.
+- [All 35 Projects & Apps](https://ramascript.com/projects.md): Complete directory across Client Projects, Personal Google Play Apps, Mini Projects, and Demo Sites.
+- [Services & Consulting](https://ramascript.com/services.md): Scope, deliverables, timelines, and development workflow for AI Agents, RAG Systems, Mobile Apps, Web Platforms, Python ETL, and Mentorship.
+- [Engineering Blog](https://ramascript.com/blog.md): Technical deep dives on RAG architecture, tool-calling AI agents, Flutter clean architecture, privacy-first Android apps, MediaPipe vision, and SEO/GEO.
+- [Contact & Hiring](https://ramascript.com/contact.md): Direct developer contact (ramanand.in7@gmail.com), LinkedIn, and freelance/role inquiry options.
 
-## Professional Focus
+## Machine-Readable Dossiers
 
-Ramanand Kumar is transitioning into AI engineering with deep hands-on experience in:
-
-- **LLM Engineering**: Integrating OpenAI GPT-4o, Anthropic Claude, and Google Gemini APIs into production applications
-- **AI Agents**: Building autonomous multi-step agents using tool calling and function-calling patterns
-- **RAG Systems**: Designing Retrieval-Augmented Generation pipelines with vector databases (Pinecone, ChromaDB, pgvector) for document-grounded question answering
-- **Prompt Engineering**: Structuring system prompts, few-shot examples, and guardrails for reliable LLM behavior
-- **Flutter & Mobile**: Cross-platform iOS and Android apps (BLoC, Riverpod, Firebase, Google Play Console)
-- **Full-Stack Web**: React, TypeScript, Node.js, REST APIs, Supabase, MySQL
-- **Data & Automation**: Python, Pandas, NumPy, PyTorch, Scikit-Learn
+- [Full Text Dossier (llms-full.txt)](https://ramascript.com/llms-full.txt): Single-file complete Markdown knowledge base covering bio, every project, every service, reviews, certificates, blog summaries, and FAQs.
+- [Structured Portfolio Catalog (ai-catalog.json)](https://ramascript.com/ai-catalog.json): Structured JSON feed of skills, services, projects, education, and links.
 
 ## Services Offered
 
-1. AI Agents & Custom Chatbots — Autonomous agents, WhatsApp/web chatbots, multi-turn conversation memory
-2. RAG Integration & Knowledge Engines — Document ingestion, vector search, zero-hallucination guardrails
-3. Mobile App Development — Flutter (iOS & Android), Native Android (Kotlin/Java)
-4. Full-Stack Web Engineering — React, Node.js, REST APIs, cloud hosting
-5. Data Analysis & Python Automation — ETL pipelines, web scrapers, automated reports
-6. 1-on-1 Mentorship — Flutter, React, Python, System Design
+- [AI Agents & Custom Chatbots](https://ramascript.com/services/ai-agents-custom-chatbots.md): Autonomous multi-step AI agents, intelligent customer support chatbots, and tool-calling LLM workflows built for real business productivity. (Timeline: 2-4 weeks)
+- [RAG Integration & Knowledge Engines](https://ramascript.com/services/rag-integration-knowledge-engines.md): Grounding LLMs with your private business documents, PDFs, and databases using Retrieval-Augmented Generation (RAG) and high-speed vector search. (Timeline: 2-4 weeks)
+- [Mobile App Development](https://ramascript.com/services/mobile-app-development.md): High-performance cross-platform Flutter and native Android applications built with clean architecture, offline-first data, and 60fps responsiveness. (Timeline: 3-6 weeks)
+- [Full-Stack Web Engineering](https://ramascript.com/services/full-stack-web-engineering.md): Modern web platforms, client dashboards, and custom SaaS products built with React, Node.js, and scalable cloud databases. (Timeline: 2-5 weeks)
+- [Data Analysis & Python Automation](https://ramascript.com/services/data-analysis-python-automation.md): Automated data pipelines, web scrapers, data cleaning workflows, and analytics reporting designed to eliminate manual spreadsheet bottlenecks. (Timeline: 1-3 weeks)
+- [1-on-1 Full-Stack & Mobile Mentorship](https://ramascript.com/services/1-on-1-full-stack-mobile-mentorship.md): Direct personalized 1-on-1 coaching for aspiring developers looking to master Flutter, React, Python, or Modern System Architecture through practical real-world projects. (Timeline: Flexible Sprints)
 
-## Technology Stack
+## Featured Projects & Apps
 
-AI/ML: OpenAI API, Claude API, Google Gemini, Hugging Face, LangChain, MediaPipe, OpenCV, PyTorch, Scikit-Learn
-Mobile: Flutter, Dart, Native Android, BLoC, Riverpod, Firebase
-Web: React JS, TypeScript, Node.js, Express, REST APIs, HTML5/CSS3
-Data: Python, Pandas, NumPy, Jupyter
-Databases: Firebase, Supabase, PostgreSQL, MySQL, SQLite, Pinecone, ChromaDB
-Tools: Git, GitHub, Postman, Figma, Vercel, AWS
+- [Student Sahayak](https://ramascript.com/projects/student-sahayak.md): Live on Play Store — A comprehensive student management app built for an educational institution. Features include schedule management, syllabus tracking, admin panel, notifications, and Google Sign-In.
+- [USH Online Academy](https://ramascript.com/projects/ush-online-academy.md): SaaS e-learning platform · Delivered in 15 days — A complete e-learning SaaS platform built for online course selling, student management, video-based learning, and secure payments. Designed to help the academy manage digital education professionally from one platform.
+- [Pro Route](https://ramascript.com/projects/pro-route.md): AI dashcam & fleet security website — A professional business website built for ProRoute, an AI-powered vehicle surveillance and fleet security brand. Presents Rakshak dashcam features, GPS tracking, live view, driver safety alerts, incident evidence capture, and transport management solutions.
+- [FLEET TRACK](https://ramascript.com/projects/fleet-track.md): GPS fleet tracking business website — A business website for Fleet Track, a GPS vehicle tracking company offering fleet tracking, goods locator, GPS locks, and fleet management solutions. The platform presents tracking services, business benefits, and contact information.
+- [Fitlix](https://ramascript.com/projects/fitlix.md): Closed testing on Play Console — A fitness-focused mobile app built for workout tracking, gym-related features, and user fitness engagement. Currently under closed testing on Google Play with full AI posture analysis integration.
+- [Kalsharp Dosh Trimbakeshwar](https://ramascript.com/projects/kalsharp-dosh-trimbakeshwar.md): Spiritual services business website — A premium business platform built for spiritual and astrology services in Mumbai and Nashik. Focuses on client trust, presenting services clearly, and encouraging engagement through a professional and culturally aligned design.
+- [S.K. Construction](https://ramascript.com/projects/s-k-construction.md): Corporate website · Delivered in 10 days — A high-performance corporate website built for a heavy piling machinery business in Kanpur. Showcases complex machinery, construction capabilities, and project expertise in a clean, business-focused layout.
+- [Brain Rot Meter](https://ramascript.com/projects/brain-rot-meter.md): Live on Play Store · Tracks doomscrolling in real-time — An Android app that tracks how many short-form videos (Reels & Shorts) you watch each day. Features a dynamic brain mascot that visually 'fries' as your scroll count increases, platform-specific stats, and a floating overlay — all with zero data collection using Android's Accessibility API.
+- [MirrorPop](https://ramascript.com/projects/mirrorpop.md): Live on Play Store · Privacy-first lock screen mirror — A privacy-first Android lock screen mirror app that gives you instant front-camera preview, quick selfies, and glanceable checks — with the screen locked. No accounts, no cloud storage, no setup required. Just tap, glance, go.
+- [Shake Torch](https://ramascript.com/projects/shake-torch.md): Closed testing on Play Console — An Android flashlight utility that activates your torch with a single wrist shake — even with the screen off. Uses gravity-filtered accelerometer detection with adjustable sensitivity, pocket detection, and sub-700ms response time. No accounts, no data collection.
+- [Allen Connect](https://ramascript.com/projects/allen-connect.md): Used by Allenhouse College students & alumni — An Android app built for Allenhouse College that connects students, alumni, and professors. Supports networking, mentorship, event updates, and job opportunities within a single platform.
+- [Money Mirror](https://ramascript.com/projects/money-mirror.md): Live on Play Store · 4.5★ rating — A Flutter expense tracker app with budget insights, category charts, and financial reports. Helps users stay on top of their spending with a clean, intuitive UI and real-time analytics.
+- [Math Grind](https://ramascript.com/projects/math-grind.md): Gamified math practice app — A competitive math practice app with Training Mode (Easy/Medium/Hard), Race Mode, leaderboards, and Firebase-backed progress tracking. Built with Flutter and Riverpod for high performance.
+- [Shadow Talk](https://ramascript.com/projects/shadow-talk.md): Anonymous chat — privacy-first — An anonymous chat Android app that lets users communicate freely without revealing their identity. Provides a safe environment for honest conversations with end-to-end privacy.
+- [Retro Games](https://ramascript.com/projects/retro-games.md): 6 classic games in one app — An Android app that brings classic retro games in a modern interface, plus a chat feature for users to share gaming experiences.
+- [Algo Layers](https://ramascript.com/projects/algo-layers.md): Live on Play Store — A learning-focused Android app designed to help students understand programming concepts, algorithms, and logic-building topics in a structured way.
+- [Donee](https://ramascript.com/projects/donee.md): Live on Play Store — A productivity and task-management app built to help users organise daily work, track tasks, and stay consistent with a clean mobile-first experience.
+- [Gita Bodh](https://ramascript.com/projects/gita-bodh.md): Closed testing on Play Console — A spiritual learning app based on Bhagavad Gita content, built with a clean reading experience and mobile-friendly interface for daily wisdom and reflection.
+- [Neon Calc](https://ramascript.com/projects/neon-calc.md): Live on Play Store — A stylish calculator app with a neon-themed interface, built to deliver quick calculations with a modern and minimal Android experience.
+- [Reviso](https://ramascript.com/projects/reviso.md): Closed testing on Play Console — A spaced-repetition and active-recall learning app that helps students revise topics at the right time, track weak areas, and build consistent study habits.
+- [ADB King](https://ramascript.com/projects/adb-king.md): Desktop utility for Android developers — A cross-platform desktop tool designed to simplify common ADB operations for Android developers — manage devices, run commands, inspect apps, and perform debugging through a clean GUI.
 
-## Background
+## Engineering Articles
 
-- BCA (Bachelor of Computer Application) — Allenhouse Business School, Kanpur (2022–2025)
-- 2+ years of professional software development experience
-- 15+ apps published on Google Play Store
-- 20+ shipped client and personal projects
+- [How to Design Zero-Hallucination RAG Pipelines for Private Business Documents](https://ramascript.com/blog/production-rag-architecture-pinecone-chromadb-pgvector.md): A practical engineering blueprint for Retrieval-Augmented Generation (RAG): document chunking, Pinecone vs. ChromaDB vs. pgvector tradeoffs, re-ranking, source citations, and strict prompt guardrails.
+- [From Basic Chatbots to Autonomous AI Agents: Tool Calling, Memory & Token Optimization](https://ramascript.com/blog/ai-agents-tool-calling-openai-claude-gemini.md): How to architect reliable multi-step AI agents with OpenAI, Anthropic Claude, and Google Gemini using structured JSON outputs, function calling, memory management, and safe human handoff.
+- [Privacy-First Android Engineering: Lessons from Brain Rot Meter, MirrorPop, and Shake Torch](https://ramascript.com/blog/building-zero-data-android-apps-accessibility-camera-sensors.md): Inside the architecture of three privacy-first Android utilities built without user accounts or cloud tracking: Accessibility API reel counting, lock-screen camera preview, and sub-700ms accelerometer gesture detection.
+- [Shipping 15+ Flutter Apps to Google Play Store: Clean Architecture, BLoC/Riverpod & Release Checklist](https://ramascript.com/blog/flutter-clean-architecture-bloc-riverpod-play-store.md): Lessons from building and publishing 15+ Flutter and Android apps including Student Sahayak, Money Mirror, Math Grind, and Fitlix: modular folders, state management, offline caching, and Play Console readiness.
+- [Real-Time Computer Vision in the Browser with MediaPipe, HTML5 Canvas, and WebRTC](https://ramascript.com/blog/realtime-computer-vision-browser-mediapipe-webrtc.md): How Fitlix AI Trainer and Shadow Draw run real-time pose rep validation and hand-gesture air drawing directly inside a browser with zero backend GPU inference cost.
+- [Engineering Fast Full-Stack Client Platforms: Lessons from USH Online Academy & Pro Route](https://ramascript.com/blog/full-stack-saas-delivery-react-firebase-razorpay.md): How to scope, build, and launch production web platforms and SaaS portals rapidly using React, TypeScript, Firebase/Supabase, REST APIs, and Razorpay checkout.
+- [Eliminating Manual Spreadsheet Bottlenecks with Python, Pandas, and Automated Reporting](https://ramascript.com/blog/python-etl-automation-replacing-manual-spreadsheets.md): Practical patterns for replacing repetitive CSV/Excel work with resilient Python ETL pipelines, data cleaning with Pandas & NumPy, and scheduled PDF/Excel reports.
+- [Technical SEO, AI/GEO (llms.txt), and 100/100 Core Web Vitals on GitHub Pages](https://ramascript.com/blog/technical-seo-and-geo-for-developer-portfolios.md): How ramascript.com pairs static HTML prerendering, @graph JSON-LD structured data, WebP optimization, inline SVG icons, and llms.txt / Markdown mirrors to excel in Google Search and AI answer engines.
 
-## Contact & Hiring
+## Verified Profiles
 
-Available for freelance AI engineering projects, LLM integration work, mobile app development, and full-stack builds.
-
-LinkedIn: https://www.linkedin.com/in/ramanand-kumar/
-Email: ramanand.in7@gmail.com
-Portfolio: https://ramascript.com
+- [GitHub (@RamaScript)](https://github.com/RamaScript): Open-source repositories and project source code.
+- [LinkedIn (Ramanand Kumar)](https://www.linkedin.com/in/ramanand-kumar/): Direct professional profile for hiring and project inquiries.
+- [Google Play Developer (RamaScript)](https://play.google.com/store/apps/developer?id=RamaScript): Published Android and Flutter mobile apps.
+- [X / Twitter (@RamaScript)](https://x.com/RamaScript): Engineering updates and product launches.
+- [YouTube (@RamaScript)](https://www.youtube.com/@RamaScript): Developer videos and demos.

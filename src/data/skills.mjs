@@ -1,0 +1,67 @@
+export const SKILLS_CATEGORIES = [
+  {
+    category: "AI Agents & RAG Workflows",
+    icon: "fas fa-brain",
+    description: "Autonomous LLM agents, vector search pipelines & custom chatbots",
+    skills: [
+      { name: "OpenAI API", image: "res/images/logo/openai.svg" },
+      { name: "Claude API", image: "res/images/logo/claude.svg" },
+      { name: "Google Gemini", image: "res/images/logo/gemini.svg" },
+      { name: "Hugging Face", image: "res/images/logo/huggingface.svg" },
+      { name: "MediaPipe", image: "res/images/logo/mediapipe.svg" },
+      { name: "OpenCV", image: "res/images/logo/opencv.svg" },
+    ],
+  },
+  {
+    category: "Mobile App Development",
+    icon: "fas fa-mobile-screen-button",
+    description: "High-performance cross-platform & native mobile applications",
+    skills: [
+      { name: "Flutter", image: "res/images/logo/flutter.svg" },
+      { name: "Dart", image: "res/images/logo/dart.svg" },
+      { name: "Native Android", image: "res/images/opt/logos/android.webp" },
+      { name: "BLoC / Cubit", image: "res/images/logo/bloc.svg" },
+      { name: "Riverpod" },
+      { name: "Google Play Console", image: "res/images/logo/googleplayconsole.svg" },
+    ],
+  },
+  {
+    category: "Web & Full-Stack",
+    icon: "fas fa-globe",
+    description: "Responsive, high-converting web applications & frontend systems",
+    skills: [
+      { name: "React JS", image: "res/images/opt/logos/reactjs.webp" },
+      { name: "TypeScript", image: "res/images/opt/logos/typescript.webp" },
+      { name: "JavaScript", image: "res/images/opt/logos/javascript.webp" },
+      { name: "Node.js", image: "res/images/opt/logos/nodejs.webp" },
+      { name: "REST APIs", image: "res/images/logo/restapis.svg" },
+      { name: "HTML5 / CSS3", image: "res/images/opt/logos/html5.webp" },
+    ],
+  },
+  {
+    category: "Data Analysis & Python",
+    icon: "fas fa-chart-line",
+    description: "Automated data workflows, machine learning models & analytics",
+    skills: [
+      { name: "Python", image: "res/images/opt/logos/python.webp" },
+      { name: "Pandas", image: "res/images/logo/pandas.svg" },
+      { name: "NumPy", image: "res/images/logo/numpy.svg" },
+      { name: "PyTorch", image: "res/images/logo/pytorch.svg" },
+      { name: "Scikit-Learn", image: "res/images/logo/scikitlearn.svg" },
+    ],
+  },
+  {
+    category: "Databases, Cloud & Tools",
+    icon: "fas fa-database",
+    description: "Scalable data storage, cloud backends & dev infrastructure",
+    skills: [
+      { name: "Firebase", image: "res/images/opt/logos/firebase.webp" },
+      { name: "Supabase", image: "res/images/opt/logos/supabase.webp" },
+      { name: "MySQL", image: "res/images/opt/logos/mysql.webp" },
+      { name: "SQLite", image: "res/images/logo/sqlite.svg" },
+      { name: "Git & GitHub", image: "res/images/opt/logos/git.webp" },
+      { name: "Postman", image: "res/images/opt/logos/postman.webp" },
+      { name: "Figma", image: "res/images/logo/figma.svg" },
+    ],
+  },
+];
