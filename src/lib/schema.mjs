@@ -13,8 +13,16 @@ export function personNode() {
     "@type": "Person",
     "@id": PERSON_ID,
     name: SITE.name,
-    alternateName: [SITE.brand, "Rama Script", "ramanand.in7"],
+    givenName: "Ramanand",
+    familyName: "Kumar",
+    alternateName: ["Ramanand", SITE.brand, "Rama Script", "ramanand.in7"],
     url: `${SITE.origin}/`,
+    mainEntityOfPage: `${SITE.origin}/`,
+    brand: {
+      "@type": "Brand",
+      name: SITE.brand,
+      url: `${SITE.origin}/`,
+    },
     image: {
       "@type": "ImageObject",
       url: `${SITE.origin}/res/images/opt/hero-580.webp`,
