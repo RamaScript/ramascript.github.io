@@ -2364,26 +2364,6 @@
   text-align: center;
 }
 
-.footer-available-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  background: #f0fdf4;
-  border: 1px solid #bbf7d0;
-  border-radius: 3rem;
-  padding: 0.35rem 0.95rem;
-  font-size: 0.8rem;
-  color: #15803d;
-  font-weight: 700;
-}
-
-.footer-available-badge .dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: #16a34a;
-}
-
 .footer-nav {
   display: flex;
   gap: 1.25rem;

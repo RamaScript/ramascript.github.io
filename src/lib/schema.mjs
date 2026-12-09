@@ -49,6 +49,16 @@ export function personNode() {
       url: edu.url,
     })),
     knowsAbout: SITE.knowsAbout,
+    makesOffer: ALL_SERVICES.map((svc) => ({
+      "@type": "Offer",
+      areaServed: "Worldwide",
+      itemOffered: {
+        "@type": "Service",
+        name: svc.title,
+        description: svc.description,
+        url: `${SITE.origin}${svc.url}`,
+      },
+    })),
     sameAs: SITE.sameAs,
   };
 }

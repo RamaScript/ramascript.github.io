@@ -209,9 +209,6 @@ function renderFooter(icons, { isHome = false } = {}) {
   return `
   <footer class="site-footer">
     <div class="footer-inner">
-      <div class="footer-available-badge">
-        <span class="dot" aria-hidden="true"></span> Currently available for new projects
-      </div>
       <nav class="footer-nav" aria-label="Footer navigation">
         ${links.map((l) => `<a href="${l.href}">${esc(l.label)}</a>`).join("")}
       </nav>
