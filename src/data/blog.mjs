@@ -321,4 +321,130 @@ export const BLOG_POSTS = [
       },
     ],
   },
+  {
+    slug: "hire-ai-agent-chatbot-developer-guide",
+    title: "Building a Custom AI Agent or WhatsApp Chatbot for Your Business: Scope, Architecture & Timeline",
+    description:
+      "Everything founders need to scope a production AI agent or customer support chatbot: OpenAI/Claude/Gemini tool calling, WhatsApp & web integration, CRM webhooks, guardrails, and 2–4 week delivery.",
+    category: "Hiring & AI Solutions",
+    tags: ["Hire AI Developer", "AI Agents", "WhatsApp Chatbot", "OpenAI", "Claude", "Gemini"],
+    datePublished: "2026-12-09",
+    dateModified: "2026-12-11",
+    relatedServices: ["ai-agents-custom-chatbots", "rag-integration-knowledge-engines"],
+    relatedProjects: ["ush-online-academy", "allen-connect"],
+    sections: [
+      {
+        heading: "When a Business Needs an AI Agent Instead of a Generic Chat Widget",
+        paragraphs: [
+          "Most website chat widgets either trap visitors inside rigid button trees or act as ungrounded wrappers that guess answers. A production AI agent connects directly to your real business logic: answering product questions accurately, qualifying leads into your CRM or email, checking schedules or order records, and escalating cleanly to your team when human review is needed.",
+        ],
+      },
+      {
+        heading: "What Is Included in a Production AI Agent Build (2–4 Weeks)",
+        paragraphs: [
+          "At RamaScript, custom AI agent and chatbot builds cover the complete production lifecycle rather than a fragile notebook demo:",
+        ],
+        bullets: [
+          "Integration with OpenAI GPT-4o, Anthropic Claude, or Google Gemini chosen per latency, reasoning quality, and token budget.",
+          "Structured JSON outputs and schema-validated function/tool calling for safe CRM, calendar, webhook, or database actions.",
+          "Deployment on WhatsApp Business API, Telegram, or a custom responsive web chat widget with multi-turn conversation memory.",
+          "Prompt safety guardrails, fallback flows, token usage optimization, and clean handoff documentation.",
+        ],
+      },
+      {
+        heading: "How to Get Started",
+        paragraphs: [
+          "You only need three inputs to start scoping: your target channel (website, WhatsApp, or internal tool), the data or APIs the assistant should read or update, and your desired handoff workflow. Full scope details are available on the AI Agents & Custom Chatbots service page or via direct inquiry at https://ramascript.com/hire/.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "private-rag-chatbot-for-company-documents",
+    title: "How to Build a Private RAG Knowledge Engine Over Company PDFs & Manuals Without Data Leaks",
+    description:
+      "How startups and teams query internal PDFs, SOPs, Docs, and Sheets using Retrieval-Augmented Generation (RAG) with Pinecone, ChromaDB, or pgvector, source citations, and zero model retraining.",
+    category: "Hiring & AI Solutions",
+    tags: ["RAG Chatbot", "Private AI", "Document Search", "Pinecone", "ChromaDB", "pgvector"],
+    datePublished: "2026-12-09",
+    dateModified: "2026-12-11",
+    relatedServices: ["rag-integration-knowledge-engines", "ai-agents-custom-chatbots"],
+    relatedProjects: ["institute-course-portal", "student-sahayak"],
+    sections: [
+      {
+        heading: "Turn Scattered Company Files into Instant Cited Answers",
+        paragraphs: [
+          "Teams waste hours hunting across PDF manuals, Google Docs, onboarding guides, and spreadsheets. A Retrieval-Augmented Generation (RAG) knowledge engine indexes your private documents into searchable vector embeddings so staff or customers can ask natural-language questions and receive verified answers with exact page and file citations.",
+        ],
+      },
+      {
+        heading: "How Proprietary Data Stays Confidential",
+        paragraphs: [
+          "Enterprise RAG workflows keep business documents isolated inside your own vector store (Pinecone, ChromaDB, or PostgreSQL pgvector) with API endpoints configured for zero model retraining:",
+        ],
+        bullets: [
+          "Automated parsing pipelines for PDFs, Docs, and structured spreadsheets with metadata tracking.",
+          "Vector search paired with strict prompt boundaries that refuse out-of-scope fabrication.",
+          "Scheduled re-indexing jobs whenever new handbooks, policies, or product specs are added.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "hire-flutter-app-developer-google-play-launch",
+    title: "Launching a Cross-Platform Flutter Mobile App on Google Play Store: End-to-End Engineering Guide",
+    description:
+      "What goes into shipping a production Flutter iOS/Android app from UI to Google Play Console release, drawing on 15+ published apps including Student Sahayak, Fitlix, Brain Rot Meter, and Money Mirror.",
+    category: "Hiring & Mobile Solutions",
+    tags: ["Hire Flutter Developer", "Mobile App Development", "Google Play Store", "BLoC", "Riverpod", "Firebase"],
+    datePublished: "2026-12-10",
+    dateModified: "2026-12-11",
+    relatedServices: ["mobile-app-development", "1-on-1-full-stack-mobile-mentorship"],
+    relatedProjects: ["student-sahayak", "fitlix", "brain-rot-meter", "mirrorpop", "money-mirror"],
+    sections: [
+      {
+        heading: "Single Codebase for Android & iOS Without Sacrificing 60fps Speed",
+        paragraphs: [
+          "For startups, educators, fitness brands, and consumer utility apps, Flutter delivers native-feeling 60fps responsiveness on both Android and iOS from one modular Dart codebase. Having published 15+ apps on Google Play—including client apps like Student Sahayak and Fitlix alongside utilities like Brain Rot Meter, MirrorPop, and Money Mirror—the key difference between a prototype and a store-ready app is architecture and compliance.",
+        ],
+      },
+      {
+        heading: "End-to-End Scope from Architecture to Play Store Approval (3–6 Weeks)",
+        bullets: [
+          "Clean layered codebase using BLoC/Cubit or Riverpod state management for predictable scaling.",
+          "Firebase or Supabase authentication, Cloud Firestore sync, push alerts, and offline SQLite/Hive caching.",
+          "Payment gateway integration (Razorpay, Stripe, Cashfree) for subscriptions or courses.",
+          "Full Google Play Console configuration, Data Safety declarations, closed testing management, release signing, and 30 days of post-launch support.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "build-business-website-or-saas-mvp-fast",
+    title: "Launching a High-Converting Business Website or SaaS MVP in 10–15 Days",
+    description:
+      "How businesses launch fast, SEO-ready corporate sites and SaaS platforms using React, TypeScript, Node.js, Firebase, and Razorpay — illustrated by S.K. Construction, Pro Route, and USH Online Academy.",
+    category: "Hiring & Web Solutions",
+    tags: ["Web Development", "SaaS MVP", "React", "Node.js", "Firebase", "Technical SEO"],
+    datePublished: "2026-12-10",
+    dateModified: "2026-12-11",
+    relatedServices: ["full-stack-web-engineering"],
+    relatedProjects: ["ush-online-academy", "pro-route", "s-k-construction", "fleet-track"],
+    sections: [
+      {
+        heading: "Speed Without Compromising Clean Architecture or SEO",
+        paragraphs: [
+          "Whether a business needs an authoritative corporate website (like S.K. Construction delivered in 10 days, Pro Route for AI dashcams, or Fleet Track for GPS logistics) or a complete SaaS learning platform with video courses and Razorpay payments (like USH Online Academy delivered in 15 days), focused scoping prevents multi-month delays.",
+        ],
+      },
+      {
+        heading: "What Modern Web Platforms Require Out of the Box",
+        bullets: [
+          "Mobile-first responsive design with WCAG AA contrast and sub-second page transitions.",
+          "Clean REST APIs, role-based authentication, and scalable PostgreSQL, MySQL, Firebase, or Supabase schemas.",
+          "Technical SEO foundation from day one: semantic headings, fast WebP assets, Schema.org structured data, sitemaps, and clean canonical URLs.",
+        ],
+      },
+    ],
+  },
 ];

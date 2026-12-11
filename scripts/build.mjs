@@ -22,13 +22,14 @@ import {
   renderBlogIndexPage,
   renderBlogPostPage,
   renderContactPage,
+  renderHirePage,
   renderLegacyServiceDetailPage,
   render404Page,
 } from "../src/lib/templates.mjs";
 
 const ROOT = process.cwd();
 const DIST = path.join(ROOT, "dist");
-const BUILD_DATE = "2026-12-08";
+const BUILD_DATE = "2026-12-11";
 
 function minifyHtml(html) {
   const preserved = [];
@@ -118,6 +119,44 @@ function buildManifest() {
   );
 }
 
+function buildRssXml() {
+  const escXml = (s) =>
+    String(s ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+
+  const items = [...BLOG_POSTS]
+    .reverse()
+    .map((post) => {
+      const url = `${SITE.origin}/blog/${post.slug}/`;
+      return `    <item>
+      <title>${escXml(post.title)}</title>
+      <link>${url}</link>
+      <guid isPermaLink="true">${url}</guid>
+      <pubDate>${new Date(post.datePublished).toUTCString()}</pubDate>
+      <category>${escXml(post.category)}</category>
+      <description>${escXml(post.description)}</description>
+    </item>`;
+    })
+    .join("\n");
+
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>${escXml(SITE.brand)} — ${escXml(SITE.name)} Engineering Blog</title>
+    <link>${SITE.origin}/blog/</link>
+    <description>Engineering articles and solution guides on AI Agents, RAG pipelines, Flutter apps, Android utilities, and Full-Stack Web development.</description>
+    <language>en-us</language>
+    <lastBuildDate>${new Date(BUILD_DATE).toUTCString()}</lastBuildDate>
+    <atom:link href="${SITE.origin}/rss.xml" rel="self" type="application/rss+xml" />
+${items}
+  </channel>
+</rss>
+`;
+}
+
 function buildSitemapXml(urls) {
   const rows = urls
     .map(
@@ -140,7 +179,7 @@ async function run() {
   // Clean dist/ and generated route folders at root before writing
   fs.rmSync(DIST, { recursive: true, force: true });
   fs.mkdirSync(DIST, { recursive: true });
-  for (const dir of ["about", "projects", "services", "blog", "contact", "assets"]) {
+  for (const dir of ["about", "projects", "services", "blog", "contact", "hire", "assets"]) {
     fs.rmSync(path.join(ROOT, dir), { recursive: true, force: true });
   }
 
@@ -222,6 +261,9 @@ async function run() {
   writeOut("contact/index.html", renderContactPage(inlineCss));
   sitemapUrls.push({ loc: "/contact/", changefreq: "monthly", priority: "0.85" });
 
+  writeOut("hire/index.html", renderHirePage(inlineCss));
+  sitemapUrls.push({ loc: "/hire/", changefreq: "weekly", priority: "0.95" });
+
   // Non-indexed utility / legacy / 404 pages (NOT added to sitemap.xml)
   writeOut("service-detail.html", renderLegacyServiceDetailPage(inlineCss));
   writeOut("404.html", render404Page(inlineCss));
@@ -230,6 +272,7 @@ async function run() {
   writeOut("llms.txt", generateLlmsTxt());
   writeOut("llms-full.txt", generateLlmsFullTxt());
   writeOut("ai-catalog.json", generateAiCatalogJson());
+  writeOut("rss.xml", buildRssXml());
 
   for (const [mdPath, mdContent] of generateRouteMarkdown().entries()) {
     writeOut(mdPath, mdContent);

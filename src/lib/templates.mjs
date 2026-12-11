@@ -19,6 +19,7 @@ import {
   buildBlogIndexSchema,
   buildBlogPostSchema,
   buildContactSchema,
+  buildHireSchema,
   wordCountOfPost,
 } from "./schema.mjs";
 
@@ -189,15 +190,16 @@ function renderFooter(icons, { isHome = false } = {}) {
   const links = isHome
     ? [
         { label: "Home", href: "#home" },
+        { label: "Hire Me", href: "/hire/" },
         { label: "About", href: "/about/" },
         { label: "Projects", href: "/projects/" },
-        { label: "Skills", href: "#skills" },
         { label: "Services", href: "/services/" },
         { label: "Blog", href: "/blog/" },
         { label: "Contact", href: "/contact/" },
       ]
     : [
         { label: "Home", href: "/" },
+        { label: "Hire Me", href: "/hire/" },
         { label: "About", href: "/about/" },
         { label: "Projects", href: "/projects/" },
         { label: "Services", href: "/services/" },
@@ -466,6 +468,7 @@ function wrapDocument({
         : ""
     }
     <link rel="llms-txt" href="${SITE.origin}/llms.txt" />
+    <link rel="alternate" type="application/rss+xml" title="${SITE.brand} — ${SITE.name} Engineering Blog" href="${SITE.origin}/rss.xml" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="icon" type="image/png" href="/res/images/favicon.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/res/images/apple-touch-icon.png" />
@@ -858,6 +861,11 @@ export function renderHomePage(inlineCss) {
           )
           .join("")}
       </div>
+      <div class="section-footer-cta">
+        <a href="/hire/" class="btn-secondary">
+          ${icons.use("fas fa-briefcase")} Compare Solutions &amp; Hiring Guide
+        </a>
+      </div>
     </section>
 
     <section class="blog-section" id="blog">
@@ -866,7 +874,9 @@ export function renderHomePage(inlineCss) {
         <p class="section-subtitle">Deep dives on RAG pipelines, AI agents, Flutter architecture, privacy-first Android apps, and web engineering.</p>
       </div>
       <div class="blog-grid">
-        ${BLOG_POSTS.slice(0, 4)
+        ${[...BLOG_POSTS]
+          .slice(-4)
+          .reverse()
           .map((post) => {
             const wc = wordCountOfPost(post);
             const mins = Math.max(2, Math.ceil(wc / 200));
@@ -1537,7 +1547,7 @@ export function renderBlogIndexPage(inlineCss) {
         </p>
       </div>
       <div class="blog-grid">
-        ${BLOG_POSTS.map((post) => {
+        ${[...BLOG_POSTS].reverse().map((post) => {
           const wc = wordCountOfPost(post);
           const mins = Math.max(2, Math.ceil(wc / 200));
           return `
@@ -1700,6 +1710,160 @@ export function renderContactPage(inlineCss) {
     canonicalUrl: `${SITE.origin}/contact/`,
     markdownUrl: `${SITE.origin}/contact.md`,
     schema: buildContactSchema(),
+    inlineCss,
+    icons,
+    headerHtml,
+    mainHtml,
+    footerHtml: renderFooter(icons),
+  });
+}
+
+export function renderHirePage(inlineCss) {
+  const icons = new IconCollector();
+  const headerHtml = renderHeader(icons, { isHome: false, activeNav: "services" });
+
+  const matrix = [
+    {
+      need: "Custom AI Agent or WhatsApp / Web Support Chatbot",
+      stack: "OpenAI GPT-4o, Anthropic Claude, Google Gemini, Tool Calling, Webhooks",
+      timeline: "2–4 weeks",
+      proof: "AI Agents & RAG Workflows · Multi-turn memory & CRM handoff",
+      href: "/services/ai-agents-custom-chatbots/",
+      cta: "AI Agent Scope",
+    },
+    {
+      need: "Private AI Chatbot Over Company PDFs, Docs & Manuals (RAG)",
+      stack: "RAG, Vector Embeddings, Pinecone, ChromaDB, pgvector, Guardrails",
+      timeline: "2–4 weeks",
+      proof: "Document parsing, source citations & isolated knowledge bases",
+      href: "/services/rag-integration-knowledge-engines/",
+      cta: "RAG Engine Scope",
+    },
+    {
+      need: "Cross-Platform Mobile App (Android & iOS) + Play Store Release",
+      stack: "Flutter, Dart, BLoC, Riverpod, Native Android, Firebase, Razorpay",
+      timeline: "3–6 weeks",
+      proof: "15+ Google Play apps: Student Sahayak, Fitlix, Brain Rot Meter, MirrorPop, Money Mirror",
+      href: "/services/mobile-app-development/",
+      cta: "Mobile App Scope",
+    },
+    {
+      need: "Business Website, Corporate Platform or Full-Stack SaaS MVP",
+      stack: "React, TypeScript, Node.js, REST APIs, Supabase, Firebase, Technical SEO",
+      timeline: "2–5 weeks (10–15 day sprints)",
+      proof: "USH Online Academy (15 days), S.K. Construction (10 days), Pro Route, Fleet Track",
+      href: "/services/full-stack-web-engineering/",
+      cta: "Web & SaaS Scope",
+    },
+    {
+      need: "Data Cleaning, Web Scraping & Automated Excel/PDF Reports",
+      stack: "Python, Pandas, NumPy, ETL Pipelines, Scheduled Cloud Cron",
+      timeline: "1–3 weeks",
+      proof: "Automated ETL & spreadsheet replacement workflows",
+      href: "/services/data-analysis-python-automation/",
+      cta: "Automation Scope",
+    },
+    {
+      need: "1-on-1 Flutter, Full-Stack & System Design Mentorship",
+      stack: "Flutter, React, Python, Clean Architecture, Play Store Release, DSA",
+      timeline: "Flexible sprints",
+      proof: "Direct 1-on-1 code reviews and production project shipping",
+      href: "/services/1-on-1-full-stack-mobile-mentorship/",
+      cta: "Mentorship Scope",
+    },
+  ];
+
+  const mainHtml = `
+    <div class="page-wrapper">
+      <nav class="page-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">${icons.use("fas fa-house")} Home</a>
+        <span aria-hidden="true">/</span>
+        <span>Hire</span>
+      </nav>
+
+      <div class="page-hero-card">
+        <span class="about-eyebrow">End-to-End Engineering · Remote Worldwide</span>
+        <h1>Hire ${esc(SITE.name)} (${esc(SITE.brand)}) to Build Your Website, Mobile App, or AI Agent</h1>
+        <p class="page-hero-lead">
+          ${esc(SITE.name)} is an AI Engineer, Flutter Mobile Developer, and Full-Stack Web Developer in ${esc(SITE.locationShort)} with 2+ years of hands-on delivery, 15+ Google Play Store apps, and 20+ shipped client and personal projects.
+        </p>
+        <div class="about-cta-row" style="margin-top:1.5rem;margin-bottom:0;">
+          <a href="/contact/" class="btn-primary">${icons.use("fas fa-paper-plane")} Start a Project Inquiry</a>
+          <a href="${SITE.socials.linkedin}" target="_blank" rel="noopener noreferrer" class="btn-secondary">${icons.use("fab fa-linkedin-in")} Connect on LinkedIn</a>
+          <a href="/projects/" class="btn-secondary">${icons.use("fas fa-folder-open")} Browse All ${PROJECTS.length} Projects</a>
+        </div>
+      </div>
+
+      <section style="padding-bottom:2rem;" aria-labelledby="hire-matrix-heading">
+        <div class="section-banner" style="padding-top:1rem;">
+          <h2 id="hire-matrix-heading">What Can We Build Together?</h2>
+          <p class="section-subtitle">Direct scope, tech stack, timelines, and verified proof across AI, mobile, and web engineering.</p>
+        </div>
+        <div class="hire-table-wrap">
+          <table class="hire-matrix">
+            <thead>
+              <tr>
+                <th>Project Need</th>
+                <th>Tech Stack</th>
+                <th>Typical Timeline</th>
+                <th>Verified Proof &amp; Scope</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${matrix
+                .map(
+                  (row) => `
+                <tr>
+                  <td><strong>${esc(row.need)}</strong></td>
+                  <td>${esc(row.stack)}</td>
+                  <td>${esc(row.timeline)}</td>
+                  <td>
+                    <div>${esc(row.proof)}</div>
+                    <div style="margin-top:0.35rem;"><a href="${esc(row.href)}">${esc(row.cta)} &rarr;</a></div>
+                  </td>
+                </tr>`
+                )
+                .join("")}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="testimonials-section" style="padding-top:0;">
+        <div class="section-banner" style="padding-top:1rem;">
+          <h2>Verified Client Feedback</h2>
+          <p class="section-subtitle">Reviews from founders and product owners who shipped web and mobile platforms with ${esc(SITE.name)}.</p>
+        </div>
+        <div class="blog-grid">
+          ${TESTIMONIALS.map(
+            (t) => `
+            <article class="testimonial-card" style="flex:none;">
+              <div class="testimonial-stars" role="img" aria-label="5 out of 5 stars">
+                ${Array.from({ length: 5 }, () => icons.use("fas fa-star")).join("")}
+              </div>
+              <p class="testimonial-text">"${esc(t.text)}"</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">${icons.use(t.icon)}</div>
+                <div class="testimonial-author-info">
+                  <h3>${esc(t.name)}</h3>
+                  <p>${esc(t.role)}</p>
+                </div>
+              </div>
+            </article>`
+          ).join("")}
+        </div>
+      </section>
+
+      ${renderFaqSection(icons, FAQ_ITEMS)}
+    </div>`;
+
+  return wrapDocument({
+    title: `Hire ${SITE.name} — Custom AI Agents, Flutter Apps & Websites | ${SITE.brand}`,
+    description:
+      "Hire Ramanand Kumar (RamaScript) for custom AI agents, WhatsApp/web RAG chatbots, cross-platform Flutter & Android apps (15+ on Google Play), and fast React/Node websites.",
+    canonicalUrl: `${SITE.origin}/hire/`,
+    markdownUrl: `${SITE.origin}/hire.md`,
+    schema: buildHireSchema(),
     inlineCss,
     icons,
     headerHtml,

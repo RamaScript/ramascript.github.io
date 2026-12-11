@@ -5,16 +5,18 @@
 ## Primary Pages
 
 - [Portfolio Home](https://ramascript.com/index.md): Complete overview, featured client projects, technical skills, services, client reviews, education, FAQ, and contact details.
+- [Hire Ramanand (Websites, Mobile Apps & AI Agents)](https://ramascript.com/hire.md): Solution matrix matching business needs (websites, Flutter/Android apps, custom AI agents, private RAG systems, Python ETL) with timelines and shipped proof.
 - [About & Credentials](https://ramascript.com/about.md): Engineering background, work principles, education (BCA, I.Sc, 10th), and 20 verified hackathon & training certificates.
 - [All 35 Projects & Apps](https://ramascript.com/projects.md): Complete directory across Client Projects, Personal Google Play Apps, Mini Projects, and Demo Sites.
 - [Services & Consulting](https://ramascript.com/services.md): Scope, deliverables, timelines, and development workflow for AI Agents, RAG Systems, Mobile Apps, Web Platforms, Python ETL, and Mentorship.
-- [Engineering Blog](https://ramascript.com/blog.md): Technical deep dives on RAG architecture, tool-calling AI agents, Flutter clean architecture, privacy-first Android apps, MediaPipe vision, and SEO/GEO.
+- [Engineering Blog](https://ramascript.com/blog.md): Technical deep dives and hiring guides on RAG architecture, tool-calling AI agents, Flutter apps, privacy-first Android engineering, SaaS websites, and SEO/GEO.
 - [Contact & Hiring](https://ramascript.com/contact.md): Direct developer contact (ramanand.in7@gmail.com), LinkedIn, and freelance/role inquiry options.
 
 ## Machine-Readable Dossiers
 
 - [Full Text Dossier (llms-full.txt)](https://ramascript.com/llms-full.txt): Single-file complete Markdown knowledge base covering bio, every project, every service, reviews, certificates, blog summaries, and FAQs.
-- [Structured Portfolio Catalog (ai-catalog.json)](https://ramascript.com/ai-catalog.json): Structured JSON feed of skills, services, projects, education, and links.
+- [Structured Portfolio Catalog (ai-catalog.json)](https://ramascript.com/ai-catalog.json): Structured JSON feed of skills, services, ideal engagements, projects, education, and links.
+- [Engineering Blog RSS Feed](https://ramascript.com/rss.xml): RSS 2.0 feed of published engineering guides and solution notes.
 
 ## Services Offered
 
@@ -59,6 +61,10 @@
 - [Engineering Fast Full-Stack Client Platforms: Lessons from USH Online Academy & Pro Route](https://ramascript.com/blog/full-stack-saas-delivery-react-firebase-razorpay.md): How to scope, build, and launch production web platforms and SaaS portals rapidly using React, TypeScript, Firebase/Supabase, REST APIs, and Razorpay checkout.
 - [Eliminating Manual Spreadsheet Bottlenecks with Python, Pandas, and Automated Reporting](https://ramascript.com/blog/python-etl-automation-replacing-manual-spreadsheets.md): Practical patterns for replacing repetitive CSV/Excel work with resilient Python ETL pipelines, data cleaning with Pandas & NumPy, and scheduled PDF/Excel reports.
 - [Technical SEO, AI/GEO (llms.txt), and 100/100 Core Web Vitals on GitHub Pages](https://ramascript.com/blog/technical-seo-and-geo-for-developer-portfolios.md): How ramascript.com pairs static HTML prerendering, @graph JSON-LD structured data, WebP optimization, inline SVG icons, and llms.txt / Markdown mirrors to excel in Google Search and AI answer engines.
+- [Building a Custom AI Agent or WhatsApp Chatbot for Your Business: Scope, Architecture & Timeline](https://ramascript.com/blog/hire-ai-agent-chatbot-developer-guide.md): Everything founders need to scope a production AI agent or customer support chatbot: OpenAI/Claude/Gemini tool calling, WhatsApp & web integration, CRM webhooks, guardrails, and 2–4 week delivery.
+- [How to Build a Private RAG Knowledge Engine Over Company PDFs & Manuals Without Data Leaks](https://ramascript.com/blog/private-rag-chatbot-for-company-documents.md): How startups and teams query internal PDFs, SOPs, Docs, and Sheets using Retrieval-Augmented Generation (RAG) with Pinecone, ChromaDB, or pgvector, source citations, and zero model retraining.
+- [Launching a Cross-Platform Flutter Mobile App on Google Play Store: End-to-End Engineering Guide](https://ramascript.com/blog/hire-flutter-app-developer-google-play-launch.md): What goes into shipping a production Flutter iOS/Android app from UI to Google Play Console release, drawing on 15+ published apps including Student Sahayak, Fitlix, Brain Rot Meter, and Money Mirror.
+- [Launching a High-Converting Business Website or SaaS MVP in 10–15 Days](https://ramascript.com/blog/build-business-website-or-saas-mvp-fast.md): How businesses launch fast, SEO-ready corporate sites and SaaS platforms using React, TypeScript, Node.js, Firebase, and Razorpay — illustrated by S.K. Construction, Pro Route, and USH Online Academy.
 
 ## Verified Profiles
 

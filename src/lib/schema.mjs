@@ -49,6 +49,23 @@ export function personNode() {
       url: edu.url,
     })),
     knowsAbout: SITE.knowsAbout,
+    hasOccupation: [
+      {
+        "@type": "Occupation",
+        name: "AI Engineer & LLM Systems Architect",
+        skills: "OpenAI API, Anthropic Claude, Google Gemini, RAG, AI Agents, Pinecone, ChromaDB, pgvector, Python",
+      },
+      {
+        "@type": "Occupation",
+        name: "Flutter & Android Mobile App Developer",
+        skills: "Flutter, Dart, BLoC, Riverpod, Native Android, Firebase, Google Play Console",
+      },
+      {
+        "@type": "Occupation",
+        name: "Full-Stack Web Developer",
+        skills: "React, TypeScript, Node.js, REST APIs, Supabase, MySQL, Technical SEO",
+      },
+    ],
     makesOffer: ALL_SERVICES.map((svc) => ({
       "@type": "Offer",
       areaServed: "Worldwide",
@@ -414,6 +431,39 @@ export function buildContactSchema() {
       breadcrumbNode([
         { name: "Home", url: "/" },
         { name: "Contact", url: "/contact/" },
+      ]),
+    ],
+  };
+}
+
+export function buildHireSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      personNode(),
+      websiteNode(),
+      {
+        "@type": "WebPage",
+        url: `${SITE.origin}/hire/`,
+        name: `Hire ${SITE.name} (${SITE.brand}) — AI Agents, Flutter Apps & Websites`,
+        description:
+          "Hire Ramanand Kumar (RamaScript) for custom AI agents, private RAG chatbots, cross-platform Flutter & Android apps, full-stack React/Node websites, and Python automation.",
+        isPartOf: { "@id": WEBSITE_ID },
+        mainEntity: { "@id": PERSON_ID },
+      },
+      {
+        "@type": "OfferCatalog",
+        name: `Freelance Engineering & Mentorship by ${SITE.name}`,
+        itemListElement: ALL_SERVICES.map((svc, idx) => ({
+          "@type": "ListItem",
+          position: idx + 1,
+          item: serviceToSchema(svc),
+        })),
+      },
+      faqNode(),
+      breadcrumbNode([
+        { name: "Home", url: "/" },
+        { name: "Hire", url: "/hire/" },
       ]),
     ],
   };

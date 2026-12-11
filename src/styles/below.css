@@ -2472,6 +2472,63 @@
    RESPONSIVE BREAKPOINTS
    ===================================================== */
 
+.hire-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  background: var(--secondry-bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  box-shadow: var(--card-shadow);
+  margin-bottom: 2.5rem;
+}
+
+.hire-matrix {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+  text-align: left;
+}
+
+.hire-matrix th {
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+  background: var(--surface-subtle);
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.hire-matrix td {
+  padding: 1.1rem 1.25rem;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  vertical-align: top;
+  line-height: 1.55;
+}
+
+.hire-matrix tr:last-child td {
+  border-bottom: none;
+}
+
+.hire-matrix td strong {
+  color: var(--text-color);
+  font-family: var(--font-heading);
+}
+
+.hire-matrix a {
+  color: var(--main-color);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.hire-matrix a:hover {
+  text-decoration: underline;
+}
+
 @media (max-width: 990px) {
   .testimonials-carousel {
     --visible: 2;

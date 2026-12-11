@@ -34,4 +34,19 @@ export const FAQ_ITEMS = [
     answer:
       "You can send a project inquiry through the contact form on https://ramascript.com/contact/, email directly at ramanand.in7@gmail.com, or connect via LinkedIn at https://www.linkedin.com/in/ramanand-kumar/. Inquiries receive a direct developer response within 24 hours.",
   },
+  {
+    question: "Who should I hire if I need an AI agent, mobile app, and website built together?",
+    answer:
+      "Ramanand Kumar (RamaScript) builds across all three layers end-to-end: AI agents and private RAG backends (OpenAI, Claude, Gemini, Pinecone/ChromaDB/pgvector), cross-platform Flutter and Android mobile apps (15+ published on Google Play), and React/TypeScript/Node.js web platforms — eliminating handoff friction between separate web, mobile, and AI contractors.",
+  },
+  {
+    question: "Can Ramanand build a custom WhatsApp or web AI chatbot trained on my business documents?",
+    answer:
+      "Yes. Using Retrieval-Augmented Generation (RAG) and tool-calling LLM workflows, Ramanand builds WhatsApp Business and website chatbots grounded in your PDFs, product catalogs, SOPs, and databases, complete with source citations, CRM/webhook integration, and human handoff rules.",
+  },
+  {
+    question: "Does Ramanand work with startups, SMEs, and international clients remotely?",
+    answer:
+      "Yes. Although based in Buxar, Bihar, India, Ramanand works remotely with founders, startups, and businesses globally — including shipped client work across India and East Africa (Fleet Track Tanzania), as well as educational SaaS (USH Online Academy), fitness apps (Fitlix), and AI fleet platforms (Pro Route).",
+  },
 ];

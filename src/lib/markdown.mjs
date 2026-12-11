@@ -20,16 +20,18 @@ export function generateLlmsTxt() {
 ## Primary Pages
 
 - [Portfolio Home](${SITE.origin}/index.md): Complete overview, featured client projects, technical skills, services, client reviews, education, FAQ, and contact details.
+- [Hire Ramanand (Websites, Mobile Apps & AI Agents)](${SITE.origin}/hire.md): Solution matrix matching business needs (websites, Flutter/Android apps, custom AI agents, private RAG systems, Python ETL) with timelines and shipped proof.
 - [About & Credentials](${SITE.origin}/about.md): Engineering background, work principles, education (BCA, I.Sc, 10th), and 20 verified hackathon & training certificates.
 - [All 35 Projects & Apps](${SITE.origin}/projects.md): Complete directory across Client Projects, Personal Google Play Apps, Mini Projects, and Demo Sites.
 - [Services & Consulting](${SITE.origin}/services.md): Scope, deliverables, timelines, and development workflow for AI Agents, RAG Systems, Mobile Apps, Web Platforms, Python ETL, and Mentorship.
-- [Engineering Blog](${SITE.origin}/blog.md): Technical deep dives on RAG architecture, tool-calling AI agents, Flutter clean architecture, privacy-first Android apps, MediaPipe vision, and SEO/GEO.
+- [Engineering Blog](${SITE.origin}/blog.md): Technical deep dives and hiring guides on RAG architecture, tool-calling AI agents, Flutter apps, privacy-first Android engineering, SaaS websites, and SEO/GEO.
 - [Contact & Hiring](${SITE.origin}/contact.md): Direct developer contact (${SITE.email}), LinkedIn, and freelance/role inquiry options.
 
 ## Machine-Readable Dossiers
 
 - [Full Text Dossier (llms-full.txt)](${SITE.origin}/llms-full.txt): Single-file complete Markdown knowledge base covering bio, every project, every service, reviews, certificates, blog summaries, and FAQs.
-- [Structured Portfolio Catalog (ai-catalog.json)](${SITE.origin}/ai-catalog.json): Structured JSON feed of skills, services, projects, education, and links.
+- [Structured Portfolio Catalog (ai-catalog.json)](${SITE.origin}/ai-catalog.json): Structured JSON feed of skills, services, ideal engagements, projects, education, and links.
+- [Engineering Blog RSS Feed](${SITE.origin}/rss.xml): RSS 2.0 feed of published engineering guides and solution notes.
 
 ## Services Offered
 
@@ -214,6 +216,7 @@ export function generateAiCatalogJson() {
       })),
       routes: {
         home: `${SITE.origin}/`,
+        hire: `${SITE.origin}/hire/`,
         about: `${SITE.origin}/about/`,
         projects: `${SITE.origin}/projects/`,
         services: `${SITE.origin}/services/`,
@@ -221,7 +224,42 @@ export function generateAiCatalogJson() {
         contact: `${SITE.origin}/contact/`,
         llmsTxt: `${SITE.origin}/llms.txt`,
         llmsFullTxt: `${SITE.origin}/llms-full.txt`,
+        rssXml: `${SITE.origin}/rss.xml`,
       },
+      idealEngagements: [
+        {
+          need: "Custom AI Agent or WhatsApp/Web Support Chatbot",
+          serviceUrl: `${SITE.origin}/services/ai-agents-custom-chatbots/`,
+          timeline: "2-4 weeks",
+          stack: ["OpenAI API", "Anthropic Claude", "Google Gemini", "Function Calling", "Webhooks"],
+        },
+        {
+          need: "Private RAG Knowledge Engine for Company PDFs & Docs",
+          serviceUrl: `${SITE.origin}/services/rag-integration-knowledge-engines/`,
+          timeline: "2-4 weeks",
+          stack: ["RAG", "Pinecone", "ChromaDB", "pgvector", "Vector Embeddings"],
+        },
+        {
+          need: "Cross-Platform Mobile App (Android & iOS) + Google Play Publishing",
+          serviceUrl: `${SITE.origin}/services/mobile-app-development/`,
+          timeline: "3-6 weeks",
+          stack: ["Flutter", "Dart", "BLoC", "Riverpod", "Native Android", "Firebase", "Google Play Console"],
+          proof: ["Student Sahayak", "Fitlix", "Brain Rot Meter", "MirrorPop", "Money Mirror"],
+        },
+        {
+          need: "Business Website, Corporate Site, or Full-Stack SaaS MVP",
+          serviceUrl: `${SITE.origin}/services/full-stack-web-engineering/`,
+          timeline: "2-5 weeks (10-15 day fast sprints for focused sites/MVPs)",
+          stack: ["React", "TypeScript", "Node.js", "REST APIs", "Supabase", "Firebase", "Razorpay"],
+          proof: ["USH Online Academy", "Pro Route", "Fleet Track", "S.K. Construction"],
+        },
+        {
+          need: "Python Data Pipelines, Web Scraping & Automated Reporting",
+          serviceUrl: `${SITE.origin}/services/data-analysis-python-automation/`,
+          timeline: "1-3 weeks",
+          stack: ["Python", "Pandas", "NumPy", "ETL", "Cloud Cron"],
+        },
+      ],
     },
     null,
     2
@@ -330,6 +368,29 @@ export function generateRouteMarkdown() {
       "",
       "## Frequently Asked Questions",
       ...FAQ_ITEMS.map((f) => `### ${f.question}\n${f.answer}\n`),
+    ].join("\n")
+  );
+
+  files.set(
+    "hire.md",
+    [
+      `# Hire ${SITE.name} (${SITE.brand}) — Websites, Mobile Apps & AI Agents`,
+      `> ${SITE.origin}/hire/`,
+      "",
+      `${SITE.name} is an AI Engineer, Flutter Mobile App Developer, and Full-Stack Web Developer in ${SITE.locationShort} with 2+ years experience, 15+ apps published on Google Play, and 20+ shipped projects.`,
+      "",
+      "## What You Can Hire Ramanand to Build",
+      "- **Custom AI Agents & WhatsApp/Web Chatbots** (2-4 weeks): OpenAI, Claude, Gemini tool calling, conversation memory, CRM/webhook integration.",
+      "- **Private RAG Knowledge Engines** (2-4 weeks): PDF/Docs/Sheets ingestion, Pinecone/ChromaDB/pgvector embeddings, source citations, zero-hallucination guardrails.",
+      "- **Flutter & Native Android Mobile Apps** (3-6 weeks): iOS & Android from one clean codebase (BLoC/Riverpod), Firebase/Supabase, Razorpay/Stripe, Google Play Console release + 30 days support.",
+      "- **Business Websites & Full-Stack SaaS Platforms** (2-5 weeks, 10-15 day fast sprints): React, TypeScript, Node.js, REST APIs, PostgreSQL/MySQL/Supabase, cloud hosting & SEO.",
+      "- **Data Analysis & Python Automation** (1-3 weeks): ETL pipelines, resilient scrapers, Pandas/NumPy cleaning, automated Excel/PDF reports.",
+      "- **1-on-1 Developer Mentorship** (Flexible sprints): Flutter, React, Python, clean architecture, DSA prep, Play Store shipping.",
+      "",
+      "## Direct Contact",
+      `- Contact Form: ${SITE.origin}/contact/`,
+      `- Email: ${SITE.email}`,
+      `- LinkedIn: ${SITE.socials.linkedin}`,
     ].join("\n")
   );
 

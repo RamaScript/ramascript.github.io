@@ -40,3 +40,23 @@ Practical patterns for replacing repetitive CSV/Excel work with resilient Python
 - Category: Web Performance & SEO | Published: 2026-11-12
 
 How ramascript.com pairs static HTML prerendering, @graph JSON-LD structured data, WebP optimization, inline SVG icons, and llms.txt / Markdown mirrors to excel in Google Search and AI answer engines.
+
+## [Building a Custom AI Agent or WhatsApp Chatbot for Your Business: Scope, Architecture & Timeline](https://ramascript.com/blog/hire-ai-agent-chatbot-developer-guide/)
+- Category: Hiring & AI Solutions | Published: 2026-12-09
+
+Everything founders need to scope a production AI agent or customer support chatbot: OpenAI/Claude/Gemini tool calling, WhatsApp & web integration, CRM webhooks, guardrails, and 2–4 week delivery.
+
+## [How to Build a Private RAG Knowledge Engine Over Company PDFs & Manuals Without Data Leaks](https://ramascript.com/blog/private-rag-chatbot-for-company-documents/)
+- Category: Hiring & AI Solutions | Published: 2026-12-09
+
+How startups and teams query internal PDFs, SOPs, Docs, and Sheets using Retrieval-Augmented Generation (RAG) with Pinecone, ChromaDB, or pgvector, source citations, and zero model retraining.
+
+## [Launching a Cross-Platform Flutter Mobile App on Google Play Store: End-to-End Engineering Guide](https://ramascript.com/blog/hire-flutter-app-developer-google-play-launch/)
+- Category: Hiring & Mobile Solutions | Published: 2026-12-10
+
+What goes into shipping a production Flutter iOS/Android app from UI to Google Play Console release, drawing on 15+ published apps including Student Sahayak, Fitlix, Brain Rot Meter, and Money Mirror.
+
+## [Launching a High-Converting Business Website or SaaS MVP in 10–15 Days](https://ramascript.com/blog/build-business-website-or-saas-mvp-fast/)
+- Category: Hiring & Web Solutions | Published: 2026-12-10
+
+How businesses launch fast, SEO-ready corporate sites and SaaS platforms using React, TypeScript, Node.js, Firebase, and Razorpay — illustrated by S.K. Construction, Pro Route, and USH Online Academy.

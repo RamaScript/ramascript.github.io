@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>RamaScript — Ramanand Kumar Engineering Blog</title>
+    <link>https://ramascript.com/blog/</link>
+    <description>Engineering articles and solution guides on AI Agents, RAG pipelines, Flutter apps, Android utilities, and Full-Stack Web development.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://ramascript.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Launching a High-Converting Business Website or SaaS MVP in 10–15 Days</title>
+      <link>https://ramascript.com/blog/build-business-website-or-saas-mvp-fast/</link>
+      <guid isPermaLink="true">https://ramascript.com/blog/build-business-website-or-saas-mvp-fast/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Hiring &amp; Web Solutions</category>
+      <description>How businesses launch fast, SEO-ready corporate sites and SaaS platforms using React, TypeScript, Node.js, Firebase, and Razorpay — illustrated by S.K. Construction, Pro Route, and USH Online Academy.</description>
+    </item>
+    <item>
+      <title>Launching a Cross-Platform Flutter Mobile App on Google Play Store: End-to-End Engineering Guide</title>
+      <link>https://ramascript.com/blog/hire-flutter-app-developer-google-play-launch/</link>
+      <guid isPermaLink="true">https://ramascript.com/blog/hire-flutter-app-developer-google-play-launch/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Hiring &amp; Mobile Solutions</category>
+      <description>What goes into shipping a production Flutter iOS/Android app from UI to Google Play Console release, drawing on 15+ published apps including Student Sahayak, Fitlix, Brain Rot Meter, and Money Mirror.</description>
+    </item>
+    <item>
+      <title>How to Build a Private RAG Knowledge Engine Over Company PDFs &amp; Manuals Without Data Leaks</title>
+      <link>https://ramascript.com/blog/private-rag-chatbot-for-company-documents/</link>
+      <guid isPermaLink="true">https://ramascript.com/blog/private-rag-chatbot-for-company-documents/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Hiring &amp; AI Solutions</category>
+      <description>How startups and teams query internal PDFs, SOPs, Docs, and Sheets using Retrieval-Augmented Generation (RAG) with Pinecone, ChromaDB, or pgvector, source citations, and zero model retraining.</description>
+    </item>
+    <item>
+      <title>Building a Custom AI Agent or WhatsApp Chatbot for Your Business: Scope, Architecture &amp; Timeline</title>
+      <link>https://ramascript.com/blog/hire-ai-agent-chatbot-developer-guide/</link>
+      <guid isPermaLink="true">https://ramascript.com/blog/hire-ai-agent-chatbot-developer-guide/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Hiring &amp; AI Solutions</category>
+      <description>Everything founders need to scope a production AI agent or customer support chatbot: OpenAI/Claude/Gemini tool calling, WhatsApp &amp; web integration, CRM webhooks, guardrails, and 2–4 week delivery.</description>
+    </item>
+    <item>
+      <title>Technical SEO, AI/GEO (llms.txt), and 100/100 Core Web Vitals on GitHub Pages</title>
+      <link>https://ramascript.com/blog/technical-seo-and-geo-for-developer-portfolios/</link>
+      <guid isPermaLink="true">https://ramascript.com/blog/technical-seo-and-geo-for-developer-portfolios/</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Web Performance &amp; SEO</category>
+      <description>How ramascript.com pairs static HTML prerendering, @graph JSON-LD structured data, WebP optimization, inline SVG icons, and llms.txt / Markdown mirrors to excel in Google Search and AI answer engines.</description>
+    </item>
+    <item>
+      <title>Eliminating Manual Spreadsheet Bottlenecks with Python, Pandas, and Automated Reporting</title>
+      <link>https://ramascript.com/blog/python-etl-automation-replacing-manual-spreadsheets/</link>
+      <guid isPermaLink="true">https://ramascript.com/blog/python-etl-automation-replacing-manual-spreadsheets/</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Data &amp; Automation</category>
+      <description>Practical patterns for replacing repetitive CSV/Excel work with resilient Python ETL pipelines, data cleaning with Pandas &amp; NumPy, and scheduled PDF/Excel reports.</description>
+    </item>
+    <item>
+      <title>Engineering Fast Full-Stack Client Platforms: Lessons from USH Online Academy &amp; Pro Route</title>
+      <link>https://ramascript.com/blog/full-stack-saas-delivery-react-firebase-razorpay/</link>
+      <guid isPermaLink="true">https://ramascript.com/blog/full-stack-saas-delivery-react-firebase-razorpay/</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Full-Stack Web</category>
+      <description>How to scope, build, and launch production web platforms and SaaS portals rapidly using React, TypeScript, Firebase/Supabase, REST APIs, and Razorpay checkout.</description>
+    </item>
+    <item>
+      <title>Real-Time Computer Vision in the Browser with MediaPipe, HTML5 Canvas, and WebRTC</title>
+      <link>https://ramascript.com/blog/realtime-computer-vision-browser-mediapipe-webrtc/</link>
+      <guid isPermaLink="true">https://ramascript.com/blog/realtime-computer-vision-browser-mediapipe-webrtc/</guid>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Computer Vision &amp; AI</category>
+      <description>How Fitlix AI Trainer and Shadow Draw run real-time pose rep validation and hand-gesture air drawing directly inside a browser with zero backend GPU inference cost.</description>
+    </item>
+    <item>
+      <title>Shipping 15+ Flutter Apps to Google Play Store: Clean Architecture, BLoC/Riverpod &amp; Release Checklist</title>
+      <link>https://ramascript.com/blog/flutter-clean-architecture-bloc-riverpod-play-store/</link>
+      <guid isPermaLink="true">https://ramascript.com/blog/flutter-clean-architecture-bloc-riverpod-play-store/</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Flutter &amp; Mobile</category>
+      <description>Lessons from building and publishing 15+ Flutter and Android apps including Student Sahayak, Money Mirror, Math Grind, and Fitlix: modular folders, state management, offline caching, and Play Console readiness.</description>
+    </item>
+    <item>
+      <title>Privacy-First Android Engineering: Lessons from Brain Rot Meter, MirrorPop, and Shake Torch</title>
+      <link>https://ramascript.com/blog/building-zero-data-android-apps-accessibility-camera-sensors/</link>
+      <guid isPermaLink="true">https://ramascript.com/blog/building-zero-data-android-apps-accessibility-camera-sensors/</guid>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Mobile Engineering</category>
+      <description>Inside the architecture of three privacy-first Android utilities built without user accounts or cloud tracking: Accessibility API reel counting, lock-screen camera preview, and sub-700ms accelerometer gesture detection.</description>
+    </item>
+    <item>
+      <title>From Basic Chatbots to Autonomous AI Agents: Tool Calling, Memory &amp; Token Optimization</title>
+      <link>https://ramascript.com/blog/ai-agents-tool-calling-openai-claude-gemini/</link>
+      <guid isPermaLink="true">https://ramascript.com/blog/ai-agents-tool-calling-openai-claude-gemini/</guid>
+      <pubDate>Sun, 18 Oct 2026 00:00:00 GMT</pubDate>
+      <category>AI Engineering</category>
+      <description>How to architect reliable multi-step AI agents with OpenAI, Anthropic Claude, and Google Gemini using structured JSON outputs, function calling, memory management, and safe human handoff.</description>
+    </item>
+    <item>
+      <title>How to Design Zero-Hallucination RAG Pipelines for Private Business Documents</title>
+      <link>https://ramascript.com/blog/production-rag-architecture-pinecone-chromadb-pgvector/</link>
+      <guid isPermaLink="true">https://ramascript.com/blog/production-rag-architecture-pinecone-chromadb-pgvector/</guid>
+      <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
+      <category>AI Engineering</category>
+      <description>A practical engineering blueprint for Retrieval-Augmented Generation (RAG): document chunking, Pinecone vs. ChromaDB vs. pgvector tradeoffs, re-ranking, source citations, and strict prompt guardrails.</description>
+    </item>
+  </channel>
+</rss>

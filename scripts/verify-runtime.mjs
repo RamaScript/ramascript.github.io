@@ -142,6 +142,7 @@ async function run() {
 
   const routes = [
     "/",
+    "/hire/",
     "/about/",
     "/projects/",
     "/projects/brain-rot-meter/",
@@ -150,6 +151,7 @@ async function run() {
     "/services/ai-agents-custom-chatbots/",
     "/blog/",
     "/blog/production-rag-architecture-pinecone-chromadb-pgvector/",
+    "/blog/hire-ai-agent-chatbot-developer-guide/",
     "/contact/",
     "/service-detail.html",
   ];

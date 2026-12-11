@@ -60,8 +60,13 @@ function testBuildBase(base, label) {
   assert.equal(aiCatalog.canonicalOrigin, ORIGIN);
   assert.equal(aiCatalog.projects.length, 35);
   assert.equal(aiCatalog.services.length, 6);
-  assert.equal(aiCatalog.blog.length, 8);
-  assert.ok(aiCatalog.faq.length >= 6);
+  assert.equal(aiCatalog.blog.length, 12);
+  assert.ok(aiCatalog.faq.length >= 10);
+  assert.ok(Array.isArray(aiCatalog.idealEngagements) && aiCatalog.idealEngagements.length >= 5);
+
+  const rss = read(base, "rss.xml");
+  assert.match(rss, /<rss version="2\.0"/);
+  assert.match(rss, /https:\/\/ramascript\.com\/blog\/hire-ai-agent-chatbot-developer-guide\//);
 
   // 3. 404.html (noindex) & legacy service-detail.html (noindex)
   const html404 = read(base, "404.html");
@@ -72,7 +77,7 @@ function testBuildBase(base, label) {
   // 4. sitemap.xml validation
   const sitemap = read(base, "sitemap.xml");
   const locs = Array.from(sitemap.matchAll(/<loc>(.*?)<\/loc>/g), (m) => m[1]);
-  assert.ok(locs.length >= 55, `Expected >=55 sitemap URLs, got ${locs.length}`);
+  assert.ok(locs.length >= 60, `Expected >=60 sitemap URLs, got ${locs.length}`);
   assert.equal(new Set(locs).size, locs.length, "Duplicate URLs in sitemap.xml");
   for (const loc of locs) {
     assert.ok(loc.startsWith(`${ORIGIN}/`), `Invalid sitemap origin: ${loc}`);
