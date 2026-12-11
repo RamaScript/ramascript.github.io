@@ -34,6 +34,96 @@ function esc(str) {
     .replace(/"/g, "&quot;");
 }
 
+const META_WEAK_END_WORDS = new Set([
+  "a", "an", "and", "are", "as", "at", "be", "built", "by", "can", "designed",
+  "for", "from", "in", "into", "is", "it", "its", "of", "on", "or", "our",
+  "powered", "that", "the", "their", "this", "to", "using", "via", "was",
+  "were", "which", "who", "with", "your",
+]);
+
+function fitMetaTitle(raw, maxLen = 64) {
+  const s = String(raw ?? "").replace(/\s+/g, " ").trim();
+  if (!s || s.length <= maxLen) return s;
+  for (const sep of [" | ", " — "]) {
+    const idx = s.lastIndexOf(sep);
+    if (idx > 0) {
+      const suffix = s.slice(idx);
+      const headBudget = maxLen - suffix.length;
+      if (headBudget >= 20) {
+        const cut = s.slice(0, headBudget + 1);
+        const sp = cut.lastIndexOf(" ");
+        const trimmedHead = (sp > 14 ? cut.slice(0, sp) : cut.slice(0, headBudget))
+          .replace(/[,;:\-—–&\s]+$/g, "")
+          .trim();
+        return `${trimmedHead}${suffix}`;
+      }
+    }
+  }
+  const sp = s.lastIndexOf(" ", maxLen);
+  return (sp > 15 ? s.slice(0, sp) : s.slice(0, maxLen))
+    .replace(/[,;:\-—–&\s]+$/g, "")
+    .trim();
+}
+
+function fitMetaDescription(raw, minLen = 120, maxLen = 158) {
+  let s = String(raw ?? "").replace(/\s+/g, " ").trim();
+  if (!s) return "";
+  if (s.length < minLen) {
+    s = `${s.replace(/[.!?]+$/, "")}. Built by Ramanand Kumar (RamaScript).`;
+    if (s.length < minLen) {
+      s = `${s.replace(/[.!?]+$/, "")}. AI, Flutter & web portfolio.`;
+    }
+  }
+  if (s.length <= maxLen) return s;
+
+  const candidates = [];
+  for (const sep of [
+    /\.\s+/g,
+    /\s+[—–]\s+/g,
+    /,\s+(?:and\s+(?:a|an|the|supports?)|with\s+(?:a|an|stunning|a\s+clean|a\s+sleek|child)|designed\s+to|built\s+to|plus\s+)/gi,
+    /,\s+/g,
+  ]) {
+    let m;
+    while ((m = sep.exec(s)) !== null) {
+      const part = s.slice(0, m.index).replace(/[,;:\-—–\s]+$/g, "").trim();
+      if (part.length >= minLen - 30 && part.length <= maxLen - 1) {
+        candidates.push(/[.!?]$/.test(part) ? part : `${part}.`);
+      }
+    }
+  }
+  const exact = candidates
+    .filter((c) => c.length >= minLen && c.length <= maxLen)
+    .sort((a, b) => b.length - a.length);
+  if (exact.length) return exact[0];
+
+  const attributed = candidates
+    .map((c) => {
+      const wShort = `${c} Built by Ramanand Kumar.`;
+      if (wShort.length >= minLen && wShort.length <= maxLen) return wShort;
+      const wBrand = `${c} Built by Ramanand Kumar (RamaScript).`;
+      if (wBrand.length >= minLen && wBrand.length <= maxLen) return wBrand;
+      return null;
+    })
+    .filter(Boolean)
+    .sort((a, b) => b.length - a.length);
+  if (attributed.length) return attributed[0];
+
+  for (let i = Math.min(maxLen - 1, s.length - 1); i >= minLen - 1; i--) {
+    if (s[i] === " " || i === s.length - 1) {
+      let cut = s.slice(0, i).replace(/[,;:\-—–]+$/g, "").trim();
+      if (!cut) continue;
+      const lastWord = cut.split(/\s+/).pop().toLowerCase().replace(/[^a-z0-9]/g, "");
+      if (META_WEAK_END_WORDS.has(lastWord)) continue;
+      if (!/[.!?]$/.test(cut)) cut += ".";
+      if (cut.length >= minLen && cut.length <= maxLen) return cut;
+    }
+  }
+
+  const sp = s.lastIndexOf(" ", maxLen - 1);
+  return (sp >= minLen - 10 ? s.slice(0, sp) : s.slice(0, maxLen - 1))
+    .replace(/[,;:\-—–\s]+$/g, "") + ".";
+}
+
 function imgDims(relPath, fallbackW = 124, fallbackH = 124) {
   const m = IMAGE_META.images[relPath];
   if (m && m.width && m.height) return { width: m.width, height: m.height };
@@ -451,13 +541,15 @@ function wrapDocument({
   footerHtml,
   extraBottomHtml = "",
 }) {
+  const safeTitle = fitMetaTitle(title);
+  const safeDescription = fitMetaDescription(description);
   return `<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>${esc(title)}</title>
-    <meta name="description" content="${esc(description)}" />
+    <title>${esc(safeTitle)}</title>
+    <meta name="description" content="${esc(safeDescription)}" />
     <meta name="author" content="${SITE.name}" />
     <meta name="robots" content="${esc(robots)}" />
     <meta name="theme-color" content="${SITE.themeColor}" />
@@ -479,8 +571,8 @@ function wrapDocument({
 
     <meta property="og:type" content="${esc(ogType)}" />
     <meta property="og:site_name" content="${SITE.brand} — ${SITE.name}" />
-    <meta property="og:title" content="${esc(title)}" />
-    <meta property="og:description" content="${esc(description)}" />
+    <meta property="og:title" content="${esc(safeTitle)}" />
+    <meta property="og:description" content="${esc(safeDescription)}" />
     <meta property="og:url" content="${esc(canonicalUrl)}" />
     <meta property="og:image" content="${SITE.ogImage}" />
     <meta property="og:image:width" content="${SITE.ogImageWidth}" />
@@ -490,8 +582,8 @@ function wrapDocument({
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@RamaScript" />
     <meta name="twitter:creator" content="@RamaScript" />
-    <meta name="twitter:title" content="${esc(title)}" />
-    <meta name="twitter:description" content="${esc(description)}" />
+    <meta name="twitter:title" content="${esc(safeTitle)}" />
+    <meta name="twitter:description" content="${esc(safeDescription)}" />
     <meta name="twitter:image" content="${SITE.ogImage}" />
 
     <link rel="preload" as="font" type="font/woff2" href="/res/fonts/inter-latin-wght-normal.woff2" crossorigin />
@@ -951,7 +1043,7 @@ export function renderHomePage(inlineCss) {
   return wrapDocument({
     title: SITE.fullTitle,
     description:
-      "Ramanand Kumar (RamaScript) — AI Engineer & Flutter Developer. Building LLM-powered agents, RAG systems, Flutter mobile apps & full-stack platforms. Available for AI, mobile & web projects.",
+      "Ramanand Kumar (RamaScript) — AI Engineer & Flutter Developer building LLM agents, RAG systems, mobile apps, and fast web platforms for global clients.",
     canonicalUrl: `${SITE.origin}/`,
     markdownUrl: `${SITE.origin}/index.md`,
     schema: buildHomeSchema(),
@@ -1079,9 +1171,9 @@ export function renderAboutPage(inlineCss) {
     </div>`;
 
   return wrapDocument({
-    title: `About ${SITE.name} (${SITE.brand}) — AI Engineer & Flutter Developer`,
+    title: `About ${SITE.name} (${SITE.brand}) — AI & Flutter Engineer`,
     description:
-      "Learn about Ramanand Kumar (RamaScript): AI Engineer, Flutter & Android developer in Bihar, India with 15+ Google Play Store apps, BCA degree, and 20+ certifications.",
+      "Learn about Ramanand Kumar (RamaScript): AI Engineer and Flutter developer from Bihar, India with 15+ Google Play apps, BCA degree, and 20+ certificates.",
     canonicalUrl: `${SITE.origin}/about/`,
     markdownUrl: `${SITE.origin}/about.md`,
     schema: buildAboutSchema(),
@@ -1147,7 +1239,7 @@ export function renderProjectsIndexPage(inlineCss) {
 
   return wrapDocument({
     title: `Projects & Google Play Apps — ${SITE.name} (${SITE.brand})`,
-    description: `Explore all ${PROJECTS.length} client projects, Flutter & Android Google Play Store apps, MediaPipe AI computer vision tools, and SaaS web platforms built by Ramanand Kumar.`,
+    description: `Explore ${PROJECTS.length} projects, Flutter and Android Google Play apps, MediaPipe AI computer vision tools, and SaaS web platforms built by Ramanand Kumar.`,
     canonicalUrl: `${SITE.origin}/projects/`,
     markdownUrl: `${SITE.origin}/projects.md`,
     schema: buildProjectsIndexSchema(),
@@ -1368,9 +1460,9 @@ export function renderServicesIndexPage(inlineCss) {
     </div>`;
 
   return wrapDocument({
-    title: `Services — AI Agents, RAG, Flutter & Web Engineering | ${SITE.name}`,
+    title: `Services — AI Agents, RAG, Flutter & Web | ${SITE.name}`,
     description:
-      "Explore freelance engineering and 1-on-1 mentorship services by Ramanand Kumar: AI agents, custom chatbots, RAG knowledge engines, Flutter/Android apps, full-stack React/Node web apps, and Python ETL automation.",
+      "Freelance engineering & mentorship by Ramanand Kumar: custom AI agents, RAG engines, Flutter & Android apps, full-stack web apps, and Python automation.",
     canonicalUrl: `${SITE.origin}/services/`,
     markdownUrl: `${SITE.origin}/services.md`,
     schema: buildServicesIndexSchema(),
@@ -1518,8 +1610,8 @@ export function renderServiceDetailPage(service, inlineCss) {
     </div>`;
 
   return wrapDocument({
-    title: `${service.title} — ${SITE.name} (${SITE.brand})`,
-    description: `${service.title}: ${service.description}`,
+    title: `${service.title} — ${SITE.name}`,
+    description: service.seoDescription || service.description,
     canonicalUrl: `${SITE.origin}${service.url}`,
     markdownUrl: `${SITE.origin}/services/${service.slug}.md`,
     schema: buildServiceDetailSchema(service),
@@ -1571,9 +1663,9 @@ export function renderBlogIndexPage(inlineCss) {
     </div>`;
 
   return wrapDocument({
-    title: `Engineering Blog — AI, Flutter, Android & Full-Stack | ${SITE.name}`,
+    title: `Engineering Blog — AI, Flutter & Web | ${SITE.name}`,
     description:
-      "Read technical engineering articles by Ramanand Kumar covering RAG pipelines, AI agents, Flutter clean architecture, privacy-first Android apps, MediaPipe computer vision, and full-stack SaaS delivery.",
+      "Technical articles by Ramanand Kumar on RAG pipelines, AI agents, Flutter clean architecture, privacy-first Android apps, MediaPipe vision & SaaS web.",
     canonicalUrl: `${SITE.origin}/blog/`,
     markdownUrl: `${SITE.origin}/blog.md`,
     schema: buildBlogIndexSchema(),
@@ -1671,8 +1763,8 @@ export function renderBlogPostPage(post, inlineCss) {
     </div>`;
 
   return wrapDocument({
-    title: `${post.title} | ${SITE.name}`,
-    description: post.description,
+    title: post.seoTitle || `${post.title} | ${SITE.name}`,
+    description: post.seoDescription || post.description,
     canonicalUrl: `${SITE.origin}/blog/${post.slug}/`,
     markdownUrl: `${SITE.origin}/blog/${post.slug}.md`,
     ogType: "article",
@@ -1708,9 +1800,9 @@ export function renderContactPage(inlineCss) {
     </div>`;
 
   return wrapDocument({
-    title: `Contact ${SITE.name} — Hire for AI, Flutter & Web Engineering`,
+    title: `Contact ${SITE.name} — Hire for AI, Flutter & Web`,
     description:
-      "Contact Ramanand Kumar (RamaScript) for freelance AI engineering, RAG systems, Flutter mobile apps, and full-stack web projects. Direct response within 24 hours.",
+      "Contact Ramanand Kumar (RamaScript) for freelance AI engineering, RAG systems, Flutter mobile apps, and full-stack web projects. Fast 24-hour response.",
     canonicalUrl: `${SITE.origin}/contact/`,
     markdownUrl: `${SITE.origin}/contact.md`,
     schema: buildContactSchema(),
@@ -1862,9 +1954,9 @@ export function renderHirePage(inlineCss) {
     </div>`;
 
   return wrapDocument({
-    title: `Hire ${SITE.name} — Custom AI Agents, Flutter Apps & Websites | ${SITE.brand}`,
+    title: `Hire ${SITE.name} — AI Agents, Flutter & Web Developer`,
     description:
-      "Hire Ramanand Kumar (RamaScript) for custom AI agents, WhatsApp/web RAG chatbots, cross-platform Flutter & Android apps (15+ on Google Play), and fast React/Node websites.",
+      "Hire Ramanand Kumar (RamaScript) for custom AI agents, WhatsApp RAG chatbots, Flutter & Android mobile apps (15+ on Google Play), and fast web SaaS.",
     canonicalUrl: `${SITE.origin}/hire/`,
     markdownUrl: `${SITE.origin}/hire.md`,
     schema: buildHireSchema(),
@@ -1899,8 +1991,9 @@ export function renderLegacyServiceDetailPage(inlineCss) {
     <script id="services-catalog-data" type="application/json">${JSON.stringify(catalog)}</script>`;
 
   return wrapDocument({
-    title: `Service Details — ${SITE.name}`,
-    description: "Browse AI engineering, mobile development, web engineering, data automation, and mentorship services.",
+    title: `Service Details — ${SITE.name} | ${SITE.brand}`,
+    description:
+      "Browse freelance AI engineering, RAG systems, Flutter mobile apps, full-stack web development, Python automation, and 1-on-1 mentorship services.",
     canonicalUrl: `${SITE.origin}/services/`,
     robots: "noindex, follow",
     inlineCss,
@@ -1934,8 +2027,9 @@ export function render404Page(inlineCss) {
     </div>`;
 
   return wrapDocument({
-    title: `404 Page Not Found — ${SITE.name}`,
-    description: "Page not found on ramascript.com.",
+    title: `404 Page Not Found — ${SITE.name} | ${SITE.brand}`,
+    description:
+      "The requested page was not found on ramascript.com. Explore projects, AI engineering services, Flutter apps, and contact Ramanand Kumar (RamaScript).",
     canonicalUrl: `${SITE.origin}/`,
     robots: "noindex, nofollow",
     inlineCss,

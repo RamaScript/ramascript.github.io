@@ -284,6 +284,8 @@ const rawServices = {
       icon: "fas fa-chalkboard-user",
       description:
         "Direct personalized 1-on-1 coaching for aspiring developers looking to master Flutter, React, Python, or Modern System Architecture through practical real-world projects.",
+      seoDescription:
+        "Direct 1-on-1 coaching for developers mastering Flutter, React, Python, and modern system architecture through real projects. By Ramanand Kumar.",
       features: [
         "1-on-1 Live Code Reviews",
         "Flutter & Full-Stack Roadmaps",

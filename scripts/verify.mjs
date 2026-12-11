@@ -103,6 +103,25 @@ function testBuildBase(base, label) {
     assert.match(html, /<meta\s+name="description"\s+content="[^"]+"/i, `${rel}: missing meta description`);
     assert.match(html, /<meta\s+property="og:image"\s+content="https:\/\/ramascript\.com\/res\/images\/og-image\.jpg"/, `${rel}: missing 1200x630 og:image`);
 
+    const decodeEntities = (v) =>
+      v
+        .replace(/&amp;/g, "&")
+        .replace(/&lt;/g, "<")
+        .replace(/&gt;/g, ">")
+        .replace(/&quot;/g, '"');
+    const titleText = decodeEntities(html.match(/<title>([^<]+)<\/title>/i)[1].trim());
+    const descText = decodeEntities(
+      html.match(/<meta\s+name="description"\s+content="([^"]+)"/i)[1].trim()
+    );
+    assert.ok(
+      titleText.length >= 25 && titleText.length <= 65,
+      `${rel}: title length ${titleText.length} outside [25, 65]: "${titleText}"`
+    );
+    assert.ok(
+      descText.length >= 120 && descText.length <= 160,
+      `${rel}: meta description length ${descText.length} outside Bing/SEO [120, 160]: "${descText}"`
+    );
+
     if (rel === "404.html" || rel === "service-detail.html") continue;
 
     // Canonical URL checks

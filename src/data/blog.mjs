@@ -2,8 +2,11 @@ export const BLOG_POSTS = [
   {
     slug: "production-rag-architecture-pinecone-chromadb-pgvector",
     title: "How to Design Zero-Hallucination RAG Pipelines for Private Business Documents",
+    seoTitle: "Zero-Hallucination RAG Pipelines Guide | Ramanand Kumar",
     description:
       "A practical engineering blueprint for Retrieval-Augmented Generation (RAG): document chunking, Pinecone vs. ChromaDB vs. pgvector tradeoffs, re-ranking, source citations, and strict prompt guardrails.",
+    seoDescription:
+      "Blueprint for Retrieval-Augmented Generation (RAG): chunking, Pinecone vs. ChromaDB vs. pgvector, re-ranking, citations, and strict guardrails.",
     category: "AI Engineering",
     tags: ["RAG", "Vector Databases", "Pinecone", "ChromaDB", "pgvector", "LLM Engineering"],
     datePublished: "2026-10-15",
@@ -59,8 +62,11 @@ export const BLOG_POSTS = [
   {
     slug: "ai-agents-tool-calling-openai-claude-gemini",
     title: "From Basic Chatbots to Autonomous AI Agents: Tool Calling, Memory & Token Optimization",
+    seoTitle: "Autonomous AI Agents & Tool Calling | Ramanand Kumar",
     description:
       "How to architect reliable multi-step AI agents with OpenAI, Anthropic Claude, and Google Gemini using structured JSON outputs, function calling, memory management, and safe human handoff.",
+    seoDescription:
+      "Architect reliable multi-step AI agents with OpenAI, Claude, and Gemini using structured JSON outputs, tool calling, memory, and human handoff.",
     category: "AI Engineering",
     tags: ["AI Agents", "OpenAI API", "Claude API", "Gemini API", "Tool Calling", "Chatbots"],
     datePublished: "2026-10-18",
@@ -107,8 +113,11 @@ export const BLOG_POSTS = [
   {
     slug: "building-zero-data-android-apps-accessibility-camera-sensors",
     title: "Privacy-First Android Engineering: Lessons from Brain Rot Meter, MirrorPop, and Shake Torch",
+    seoTitle: "Privacy-First Android App Architecture | Ramanand Kumar",
     description:
       "Inside the architecture of three privacy-first Android utilities built without user accounts or cloud tracking: Accessibility API reel counting, lock-screen camera preview, and sub-700ms accelerometer gesture detection.",
+    seoDescription:
+      "Architecture of zero-data Android utilities: Accessibility API counting, lock-screen camera preview, and accelerometer shake gestures on device.",
     category: "Mobile Engineering",
     tags: ["Android", "Flutter", "Privacy", "Google Play", "Accessibility API", "Sensors"],
     datePublished: "2026-10-20",
@@ -145,8 +154,11 @@ export const BLOG_POSTS = [
   {
     slug: "flutter-clean-architecture-bloc-riverpod-play-store",
     title: "Shipping 15+ Flutter Apps to Google Play Store: Clean Architecture, BLoC/Riverpod & Release Checklist",
+    seoTitle: "Shipping 15+ Flutter Apps to Play Store | Ramanand Kumar",
     description:
       "Lessons from building and publishing 15+ Flutter and Android apps including Student Sahayak, Money Mirror, Math Grind, and Fitlix: modular folders, state management, offline caching, and Play Console readiness.",
+    seoDescription:
+      "Lessons from publishing 15+ Flutter and Android apps: clean architecture, BLoC/Riverpod state management, offline caching, and Play Store release.",
     category: "Flutter & Mobile",
     tags: ["Flutter", "Dart", "BLoC", "Riverpod", "Clean Architecture", "Google Play Console"],
     datePublished: "2026-10-22",
@@ -192,8 +204,11 @@ export const BLOG_POSTS = [
   {
     slug: "realtime-computer-vision-browser-mediapipe-webrtc",
     title: "Real-Time Computer Vision in the Browser with MediaPipe, HTML5 Canvas, and WebRTC",
+    seoTitle: "Real-Time Browser Vision with MediaPipe | Ramanand Kumar",
     description:
       "How Fitlix AI Trainer and Shadow Draw run real-time pose rep validation and hand-gesture air drawing directly inside a browser with zero backend GPU inference cost.",
+    seoDescription:
+      "How Fitlix AI Trainer and Shadow Draw run real-time pose rep validation and hand-gesture air drawing in browser with zero backend GPU cost.",
     category: "Computer Vision & AI",
     tags: ["MediaPipe", "Computer Vision", "WebRTC", "HTML5 Canvas", "JavaScript"],
     datePublished: "2026-10-24",
@@ -224,8 +239,11 @@ export const BLOG_POSTS = [
   {
     slug: "full-stack-saas-delivery-react-firebase-razorpay",
     title: "Engineering Fast Full-Stack Client Platforms: Lessons from USH Online Academy & Pro Route",
+    seoTitle: "Fast Full-Stack SaaS Client Delivery | Ramanand Kumar",
     description:
       "How to scope, build, and launch production web platforms and SaaS portals rapidly using React, TypeScript, Firebase/Supabase, REST APIs, and Razorpay checkout.",
+    seoDescription:
+      "How to scope, build, and launch production web platforms and SaaS portals using React, TypeScript, Firebase/Supabase, REST APIs, and Razorpay.",
     category: "Full-Stack Web",
     tags: ["React", "TypeScript", "Firebase", "Razorpay", "SaaS", "Full-Stack"],
     datePublished: "2026-10-26",
@@ -256,8 +274,11 @@ export const BLOG_POSTS = [
   {
     slug: "python-etl-automation-replacing-manual-spreadsheets",
     title: "Eliminating Manual Spreadsheet Bottlenecks with Python, Pandas, and Automated Reporting",
+    seoTitle: "Python ETL Automation vs Spreadsheets | Ramanand Kumar",
     description:
       "Practical patterns for replacing repetitive CSV/Excel work with resilient Python ETL pipelines, data cleaning with Pandas & NumPy, and scheduled PDF/Excel reports.",
+    seoDescription:
+      "Replace repetitive CSV and Excel work with resilient Python ETL pipelines, Pandas and NumPy cleaning workflows, and scheduled automated reports.",
     category: "Data & Automation",
     tags: ["Python", "Pandas", "NumPy", "ETL", "Web Scraping", "Automation"],
     datePublished: "2026-11-02",
@@ -287,8 +308,11 @@ export const BLOG_POSTS = [
   {
     slug: "technical-seo-and-geo-for-developer-portfolios",
     title: "Technical SEO, AI/GEO (llms.txt), and 100/100 Core Web Vitals on GitHub Pages",
+    seoTitle: "Technical SEO, GEO & 100/100 Web Vitals | Ramanand Kumar",
     description:
       "How ramascript.com pairs static HTML prerendering, @graph JSON-LD structured data, WebP optimization, inline SVG icons, and llms.txt / Markdown mirrors to excel in Google Search and AI answer engines.",
+    seoDescription:
+      "How ramascript.com pairs static HTML prerendering, @graph JSON-LD schema, WebP images, inline SVGs, and llms.txt for Google and AI search.",
     category: "Web Performance & SEO",
     tags: ["Technical SEO", "GEO", "llms.txt", "JSON-LD", "Core Web Vitals", "GitHub Pages"],
     datePublished: "2026-11-12",
@@ -324,8 +348,11 @@ export const BLOG_POSTS = [
   {
     slug: "hire-ai-agent-chatbot-developer-guide",
     title: "Building a Custom AI Agent or WhatsApp Chatbot for Your Business: Scope, Architecture & Timeline",
+    seoTitle: "Custom AI Agent & WhatsApp Bot Guide | Ramanand Kumar",
     description:
       "Everything founders need to scope a production AI agent or customer support chatbot: OpenAI/Claude/Gemini tool calling, WhatsApp & web integration, CRM webhooks, guardrails, and 2–4 week delivery.",
+    seoDescription:
+      "Scope a production AI agent or support chatbot with OpenAI, Claude, or Gemini tool calling, WhatsApp and web integration, CRM webhooks, and guardrails.",
     category: "Hiring & AI Solutions",
     tags: ["Hire AI Developer", "AI Agents", "WhatsApp Chatbot", "OpenAI", "Claude", "Gemini"],
     datePublished: "2026-12-09",
@@ -362,8 +389,11 @@ export const BLOG_POSTS = [
   {
     slug: "private-rag-chatbot-for-company-documents",
     title: "How to Build a Private RAG Knowledge Engine Over Company PDFs & Manuals Without Data Leaks",
+    seoTitle: "Private RAG Chatbot Over Company PDFs | Ramanand Kumar",
     description:
       "How startups and teams query internal PDFs, SOPs, Docs, and Sheets using Retrieval-Augmented Generation (RAG) with Pinecone, ChromaDB, or pgvector, source citations, and zero model retraining.",
+    seoDescription:
+      "Query internal PDFs, SOPs, Docs, and Sheets using private Retrieval-Augmented Generation (RAG) with Pinecone, ChromaDB, or pgvector and citations.",
     category: "Hiring & AI Solutions",
     tags: ["RAG Chatbot", "Private AI", "Document Search", "Pinecone", "ChromaDB", "pgvector"],
     datePublished: "2026-12-09",
@@ -393,8 +423,11 @@ export const BLOG_POSTS = [
   {
     slug: "hire-flutter-app-developer-google-play-launch",
     title: "Launching a Cross-Platform Flutter Mobile App on Google Play Store: End-to-End Engineering Guide",
+    seoTitle: "Flutter App Launch on Play Store Guide | Ramanand Kumar",
     description:
       "What goes into shipping a production Flutter iOS/Android app from UI to Google Play Console release, drawing on 15+ published apps including Student Sahayak, Fitlix, Brain Rot Meter, and Money Mirror.",
+    seoDescription:
+      "End-to-end engineering guide to launching production Flutter iOS and Android apps on Google Play, backed by 15+ shipped apps by Ramanand Kumar.",
     category: "Hiring & Mobile Solutions",
     tags: ["Hire Flutter Developer", "Mobile App Development", "Google Play Store", "BLoC", "Riverpod", "Firebase"],
     datePublished: "2026-12-10",
@@ -422,8 +455,11 @@ export const BLOG_POSTS = [
   {
     slug: "build-business-website-or-saas-mvp-fast",
     title: "Launching a High-Converting Business Website or SaaS MVP in 10–15 Days",
+    seoTitle: "Launch Business Website or SaaS MVP | Ramanand Kumar",
     description:
       "How businesses launch fast, SEO-ready corporate sites and SaaS platforms using React, TypeScript, Node.js, Firebase, and Razorpay — illustrated by S.K. Construction, Pro Route, and USH Online Academy.",
+    seoDescription:
+      "How businesses launch SEO-ready corporate websites and SaaS MVPs with React, TypeScript, Node.js, Firebase, and Razorpay by Ramanand Kumar.",
     category: "Hiring & Web Solutions",
     tags: ["Web Development", "SaaS MVP", "React", "Node.js", "Firebase", "Technical SEO"],
     datePublished: "2026-12-10",
