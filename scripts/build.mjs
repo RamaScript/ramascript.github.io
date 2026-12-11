@@ -72,7 +72,6 @@ function buildRobotsTxt() {
   return `User-agent: *
 Allow: /
 Disallow: /res/docs/
-Disallow: /service-detail.html
 
 User-agent: GPTBot
 Allow: /

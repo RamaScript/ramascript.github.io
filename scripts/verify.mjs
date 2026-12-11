@@ -71,8 +71,10 @@ function testBuildBase(base, label) {
   // 3. 404.html (noindex) & legacy service-detail.html (noindex)
   const html404 = read(base, "404.html");
   assert.match(html404, /<meta\s+name="robots"\s+content="noindex/i, "404.html must be noindex");
+  assert.ok(!/<link\s+rel="canonical"/i.test(html404), "404.html must not emit canonical alongside noindex");
   const legacySvc = read(base, "service-detail.html");
   assert.match(legacySvc, /<meta\s+name="robots"\s+content="noindex/i, "service-detail.html must be noindex");
+  assert.ok(!/<link\s+rel="canonical"/i.test(legacySvc), "service-detail.html must not emit canonical alongside noindex");
 
   // 4. sitemap.xml validation
   const sitemap = read(base, "sitemap.xml");

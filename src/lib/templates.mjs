@@ -461,7 +461,11 @@ function wrapDocument({
     <meta name="author" content="${SITE.name}" />
     <meta name="robots" content="${esc(robots)}" />
     <meta name="theme-color" content="${SITE.themeColor}" />
-    <link rel="canonical" href="${esc(canonicalUrl)}" />
+    ${
+      canonicalUrl && !robots.toLowerCase().startsWith("noindex")
+        ? `<link rel="canonical" href="${esc(canonicalUrl)}" />`
+        : ""
+    }
     ${
       markdownUrl
         ? `<link rel="alternate" type="text/markdown" href="${esc(markdownUrl)}" />`
