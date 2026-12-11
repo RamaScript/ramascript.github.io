@@ -657,12 +657,26 @@
       return;
     }
 
-    const match = serviceParam
-      ? services.find((s) => s.title.toLowerCase() === serviceParam.toLowerCase())
+    const LEGACY_SERVICE_MAP = {
+      "business website development": "/services/full-stack-web-engineering/",
+      "portfolio website": "/services/full-stack-web-engineering/",
+      "web development": "/services/full-stack-web-engineering/",
+      "android app development": "/services/mobile-app-development/",
+      "app development": "/services/mobile-app-development/",
+      "flutter app development": "/services/mobile-app-development/",
+      "ai chatbot": "/services/ai-agents-custom-chatbots/",
+      "python automation": "/services/data-analysis-python-automation/",
+    };
+
+    const key = serviceParam ? serviceParam.trim().toLowerCase() : "";
+    const match = key
+      ? services.find((s) => s.title.toLowerCase() === key)
       : null;
 
     if (match) {
       window.location.replace(match.url);
+    } else if (key && LEGACY_SERVICE_MAP[key]) {
+      window.location.replace(LEGACY_SERVICE_MAP[key]);
     }
   }
 
