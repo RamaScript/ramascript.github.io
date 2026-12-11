@@ -151,9 +151,9 @@
       const hasWeb = p.webLink && p.webLink !== "N/A";
       const hasGH = p.github && p.github !== "N/A";
       const btns = [
-        hasPlay ? `<a href="${escapeHtml(p.playStore)}" target="_blank" rel="noopener noreferrer" class="overlay-btn btn-play">${svgIcon("ic-brands-google-play")} Play Store</a>` : "",
-        hasWeb ? `<a href="${escapeHtml(p.webLink)}" target="_blank" rel="noopener noreferrer" class="overlay-btn btn-web">${svgIcon("ic-solid-globe")} Visit Site</a>` : "",
-        hasGH ? `<a href="${escapeHtml(p.github)}" target="_blank" rel="noopener noreferrer" class="overlay-btn btn-gh">${svgIcon("ic-brands-github")} GitHub</a>` : "",
+        hasPlay ? `<a href="${escapeHtml(p.playStore)}" target="_blank" rel="noopener noreferrer" class="overlay-btn btn-play" aria-label="Play Store: ${escapeHtml(p.title)}">${svgIcon("ic-brands-google-play")} Play Store</a>` : "",
+        hasWeb ? `<a href="${escapeHtml(p.webLink)}" target="_blank" rel="noopener noreferrer" class="overlay-btn btn-web" aria-label="Visit Site: ${escapeHtml(p.title)}">${svgIcon("ic-solid-globe")} Visit Site</a>` : "",
+        hasGH ? `<a href="${escapeHtml(p.github)}" target="_blank" rel="noopener noreferrer" class="overlay-btn btn-gh" aria-label="GitHub: ${escapeHtml(p.title)}">${svgIcon("ic-brands-github")} GitHub</a>` : "",
       ].filter(Boolean).join("");
       const srcsetAttr = p.src160
         ? `srcset="/${escapeHtml(p.src160)} 160w, /${escapeHtml(p.optImg)} 280w" sizes="160px"`

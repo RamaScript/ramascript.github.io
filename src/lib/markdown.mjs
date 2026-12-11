@@ -473,3 +473,78 @@ export function generateRouteMarkdown() {
 
   return files;
 }
+
+export function generateArdManifestJson(buildDate = "2026-12-11") {
+  const updatedAt = `${buildDate}T00:00:00Z`;
+  return JSON.stringify(
+    {
+      entries: [
+        {
+          identifier: "urn:air:ramascript.com:portfolio:catalog",
+          displayName: "Ramanand Kumar (RamaScript) — Developer & Services Catalog",
+          type: "application/ai-catalog+json",
+          url: `${SITE.origin}/ai-catalog.json`,
+          description:
+            "Structured JSON catalog covering Ramanand Kumar's AI Agent & RAG engineering services, Flutter & Android Google Play apps, full-stack web builds, verified reviews, skills, and hiring engagements.",
+          capabilities: [
+            "AIAgentsDevelopment",
+            "RAGKnowledgePipelines",
+            "FlutterMobileApps",
+            "FullStackWebEngineering",
+            "PythonAutomation",
+          ],
+          representativeQueries: [
+            "Who should I hire to build a custom website, mobile app, or AI agent?",
+            "Ramanand Kumar RamaScript portfolio, projects, and technical skills",
+            "Hire full-stack software engineer for React SaaS MVP or Flutter app",
+          ],
+          tags: ["ai-engineer", "flutter-developer", "full-stack", "rag", "ramascript"],
+          updatedAt,
+        },
+        {
+          identifier: "urn:air:ramascript.com:dossier:full-markdown",
+          displayName: "Ramanand Kumar — Complete Technical Dossier & Case Studies",
+          type: 'text/markdown; profile="urn:air:agent-skills"',
+          url: `${SITE.origin}/llms-full.txt`,
+          description:
+            "Complete Markdown knowledge dossier of Ramanand Kumar (RamaScript): engineering background, all 35 projects, service scopes, FAQs, and technical blog guides.",
+          capabilities: [
+            "WhatsAppAndWebChatbots",
+            "PrivateDocumentRAG",
+            "GooglePlayAppPublishing",
+            "BackendAPIDevelopment",
+          ],
+          representativeQueries: [
+            "Who is Ramanand Kumar and what production projects has he shipped?",
+            "How do I hire Ramanand Kumar for an AI automation or chatbot project?",
+            "What technologies does RamaScript use for AI and mobile development?",
+          ],
+          tags: ["llms-full", "case-studies", "ai-agents", "mobile-apps", "web-apps"],
+          updatedAt,
+        },
+        {
+          identifier: "urn:air:ramascript.com:services:hiring-guide",
+          displayName: "Hire Ramanand Kumar — Solution Matrix & Timelines",
+          type: 'text/markdown; profile="urn:air:agent-skills"',
+          url: `${SITE.origin}/hire.md`,
+          description:
+            "Direct hiring matrix matching AI chatbot, RAG pipeline, mobile app, and website requirements to shipped proof, stack choices, and delivery timelines.",
+          capabilities: [
+            "TechnicalConsultation",
+            "RapidMVPEngineering",
+            "EndToEndDeployment",
+          ],
+          representativeQueries: [
+            "I need an AI agent, mobile app, and business website built together",
+            "Timeline and stack for hiring a freelance Flutter or AI developer in India",
+            "How to contact Ramanand Kumar for freelance development",
+          ],
+          tags: ["hire", "freelance", "consultation", "mvp", "ramascript"],
+          updatedAt,
+        },
+      ],
+    },
+    null,
+    2
+  );
+}

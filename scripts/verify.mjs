@@ -64,6 +64,18 @@ function testBuildBase(base, label) {
   assert.ok(aiCatalog.faq.length >= 10);
   assert.ok(Array.isArray(aiCatalog.idealEngagements) && aiCatalog.idealEngagements.length >= 5);
 
+  const ardManifest = JSON.parse(read(base, ".well-known/ard.json"));
+  assert.ok(Array.isArray(ardManifest.entries) && ardManifest.entries.length >= 3, "ard.json missing entries");
+  for (const entry of ardManifest.entries) {
+    assert.match(entry.identifier, /^urn:air:ramascript\.com:/, `Invalid ARD URN ${entry.identifier}`);
+    assert.ok(
+      Array.isArray(entry.representativeQueries) &&
+        entry.representativeQueries.length >= 2 &&
+        entry.representativeQueries.length <= 5,
+      `ARD entry ${entry.identifier} must have 2-5 representativeQueries`
+    );
+  }
+
   const rss = read(base, "rss.xml");
   assert.match(rss, /<rss version="2\.0"/);
   assert.match(rss, /https:\/\/ramascript\.com\/blog\/hire-ai-agent-chatbot-developer-guide\//);

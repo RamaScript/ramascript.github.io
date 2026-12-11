@@ -208,10 +208,13 @@ function renderHeader(icons, { isHome = false, activeNav = "home" } = {}) {
       ];
 
   const desktopLinks = navItems
-    .map(
-      (n) =>
-        `<li><a href="${n.href}"${n.key === activeNav ? ' class="active"' : ""}>${esc(n.label)}</a></li>`
-    )
+    .map((n) => {
+      const aria =
+        isHome && n.href.startsWith("#")
+          ? ` aria-label="${esc(n.label)} section"`
+          : "";
+      return `<li><a href="${n.href}"${n.key === activeNav ? ' class="active"' : ""}${aria}>${esc(n.label)}</a></li>`;
+    })
     .join("");
 
   const mobileLinks = navItems
@@ -228,7 +231,7 @@ function renderHeader(icons, { isHome = false, activeNav = "home" } = {}) {
         <div class="brand-avatar-wrap">
           <img
             src="/res/images/opt/avatar-72.webp"
-            alt="Ramanand Kumar"
+            alt=""
             width="36"
             height="36"
             class="brand-avatar"
@@ -351,13 +354,13 @@ function renderProjectCardsHtml(icons, { defaultCategory = "client", showAllInit
 
       const overlayBtns = [
         hasPlay
-          ? `<a href="${esc(project.playStore)}" target="_blank" rel="noopener noreferrer" class="overlay-btn btn-play">${icons.use("fab fa-google-play")} Play Store</a>`
+          ? `<a href="${esc(project.playStore)}" target="_blank" rel="noopener noreferrer" class="overlay-btn btn-play" aria-label="Play Store: ${esc(project.title)}">${icons.use("fab fa-google-play")} Play Store</a>`
           : "",
         hasWeb
-          ? `<a href="${esc(project.webLink)}" target="_blank" rel="noopener noreferrer" class="overlay-btn btn-web">${icons.use("fas fa-globe")} Visit Site</a>`
+          ? `<a href="${esc(project.webLink)}" target="_blank" rel="noopener noreferrer" class="overlay-btn btn-web" aria-label="Visit Site: ${esc(project.title)}">${icons.use("fas fa-globe")} Visit Site</a>`
           : "",
         hasGH
-          ? `<a href="${esc(project.github)}" target="_blank" rel="noopener noreferrer" class="overlay-btn btn-gh">${icons.use("fab fa-github")} GitHub</a>`
+          ? `<a href="${esc(project.github)}" target="_blank" rel="noopener noreferrer" class="overlay-btn btn-gh" aria-label="GitHub: ${esc(project.title)}">${icons.use("fab fa-github")} GitHub</a>`
           : "",
       ]
         .filter(Boolean)
@@ -495,7 +498,7 @@ function renderContactSection(icons, { headingTag = "h2" } = {}) {
       </div>
       <div class="column right">
         <div class="text">Message me</div>
-        <form action="" method="post" name="contact">
+        <form action="" method="post" name="contact" toolname="contact_ramanand_kumar" tooldescription="Send a project inquiry, freelance brief, or collaboration message to Ramanand Kumar (RamaScript).">
           <div class="fields">
             <div class="field name">
               <label for="name-id" class="sr-only">Name</label>
@@ -564,9 +567,10 @@ function wrapDocument({
         : ""
     }
     <link rel="llms-txt" href="${SITE.origin}/llms.txt" />
+    <link rel="ard" href="/.well-known/ard.json" />
     <link rel="alternate" type="application/rss+xml" title="${SITE.brand} — ${SITE.name} Engineering Blog" href="${SITE.origin}/rss.xml" />
     <link rel="manifest" href="/manifest.webmanifest" />
-    <link rel="icon" type="image/png" href="/res/images/favicon.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/res/images/opt/favicon-64.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/res/images/apple-touch-icon.png" />
 
     <meta property="og:type" content="${esc(ogType)}" />
@@ -945,7 +949,7 @@ export function renderHomePage(inlineCss) {
                   </div>
                 </div>
                 <div class="service-card-footer">
-                  <a href="${esc(svc.url)}" class="service-cta-btn">
+                  <a href="${esc(svc.url)}" class="service-cta-btn" aria-label="View Scope &amp; Details for ${esc(svc.title)}">
                     <span>View Scope &amp; Details</span>
                     ${icons.use("fas fa-arrow-right")}
                   </a>
@@ -984,7 +988,7 @@ export function renderHomePage(inlineCss) {
             </div>
             <h3><a href="/blog/${esc(post.slug)}/">${esc(post.title)}</a></h3>
             <p>${esc(post.description)}</p>
-            <a href="/blog/${esc(post.slug)}/" class="blog-read-more">
+            <a href="/blog/${esc(post.slug)}/" class="blog-read-more" aria-label="Read article: ${esc(post.title)}">
               Read article ${icons.use("fas fa-arrow-right")}
             </a>
           </article>`;
@@ -1443,7 +1447,7 @@ export function renderServicesIndexPage(inlineCss) {
                   </div>
                 </div>
                 <div class="service-card-footer">
-                  <a href="${esc(svc.url)}" class="service-cta-btn">
+                  <a href="${esc(svc.url)}" class="service-cta-btn" aria-label="View Scope &amp; Book ${esc(svc.title)} (${esc(svc.deliveryTime || svc.duration)})">
                     <span>View Scope &amp; Book (${esc(svc.deliveryTime || svc.duration)})</span>
                     ${icons.use("fas fa-arrow-right")}
                   </a>
@@ -1575,6 +1579,8 @@ export function renderServiceDetailPage(service, inlineCss) {
               class="service-inquiry-form"
               data-service-title="${esc(service.title)}"
               data-service-category="${esc(service.category)}"
+              toolname="request_service_quote"
+              tooldescription="Request project scope, timeline, or hiring availability for ${esc(service.title)} from Ramanand Kumar."
             >
               <div class="form-group">
                 <label for="inquiry-name">${icons.use("fas fa-user")} Full Name <span class="required">*</span></label>
@@ -1654,7 +1660,7 @@ export function renderBlogIndexPage(inlineCss) {
             </div>
             <h2><a href="/blog/${esc(post.slug)}/">${esc(post.title)}</a></h2>
             <p>${esc(post.description)}</p>
-            <a href="/blog/${esc(post.slug)}/" class="blog-read-more">
+            <a href="/blog/${esc(post.slug)}/" class="blog-read-more" aria-label="Read article: ${esc(post.title)}">
               Read article ${icons.use("fas fa-arrow-right")}
             </a>
           </article>`;

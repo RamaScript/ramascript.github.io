@@ -9,6 +9,7 @@ import {
   generateLlmsTxt,
   generateLlmsFullTxt,
   generateAiCatalogJson,
+  generateArdManifestJson,
   generateRouteMarkdown,
 } from "../src/lib/markdown.mjs";
 import {
@@ -178,7 +179,7 @@ async function run() {
   // Clean dist/ and generated route folders at root before writing
   fs.rmSync(DIST, { recursive: true, force: true });
   fs.mkdirSync(DIST, { recursive: true });
-  for (const dir of ["about", "projects", "services", "blog", "contact", "hire", "assets"]) {
+  for (const dir of ["about", "projects", "services", "blog", "contact", "hire", "assets", ".well-known"]) {
     fs.rmSync(path.join(ROOT, dir), { recursive: true, force: true });
   }
 
@@ -271,6 +272,7 @@ async function run() {
   writeOut("llms.txt", generateLlmsTxt());
   writeOut("llms-full.txt", generateLlmsFullTxt());
   writeOut("ai-catalog.json", generateAiCatalogJson());
+  writeOut(".well-known/ard.json", generateArdManifestJson(BUILD_DATE));
   writeOut("rss.xml", buildRssXml());
 
   for (const [mdPath, mdContent] of generateRouteMarkdown().entries()) {

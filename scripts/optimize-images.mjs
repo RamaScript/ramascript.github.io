@@ -140,19 +140,23 @@ async function run() {
   const certMapArr = await Promise.all(pendingCerts);
   const certMap = Object.fromEntries(certMapArr.map((x) => [x.orig, x.opt]));
 
-  // 7. PWA & Apple Touch Icons from favicon.png
+  // 7. PWA, Apple Touch & lightweight 64x64 favicon from favicon.png
   const favSrc = path.join(ROOT, "res/images/favicon.png");
   await sharp(favSrc)
+    .resize(64, 64, { fit: "contain", background: { r: 250, g: 248, b: 245, alpha: 0 } })
+    .png({ compressionLevel: 9, palette: true, quality: 85 })
+    .toFile(path.join(OPT_DIR, "favicon-64.png"));
+  await sharp(favSrc)
     .resize(192, 192, { fit: "contain", background: { r: 250, g: 248, b: 245, alpha: 1 } })
-    .png({ compressionLevel: 9 })
+    .png({ compressionLevel: 9, palette: true, quality: 90 })
     .toFile(path.join(ROOT, "res/images/icon-192.png"));
   await sharp(favSrc)
     .resize(512, 512, { fit: "contain", background: { r: 250, g: 248, b: 245, alpha: 1 } })
-    .png({ compressionLevel: 9 })
+    .png({ compressionLevel: 9, palette: true, quality: 90 })
     .toFile(path.join(ROOT, "res/images/icon-512.png"));
   await sharp(favSrc)
     .resize(180, 180, { fit: "contain", background: { r: 250, g: 248, b: 245, alpha: 1 } })
-    .png({ compressionLevel: 9 })
+    .png({ compressionLevel: 9, palette: true, quality: 90 })
     .toFile(path.join(ROOT, "res/images/apple-touch-icon.png"));
 
   // 8. Generate crisp 1200x630 Open Graph / Twitter Card image (og-image.jpg)
