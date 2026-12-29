@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://ramascript.com/sitemap.xml
 Sitemap: https://ramascript.com/reviso/sitemap.xml
 
 # Project LLMs.txt indexes served from their own repositories
