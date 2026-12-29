@@ -1,27 +1,8 @@
 User-agent: *
 Allow: /
-Disallow: /res/docs/
 
-User-agent: GPTBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-Sitemap: https://ramascript.com/sitemap.xml
 Sitemap: https://ramascript.com/reviso/sitemap.xml
 
-# LLMs.txt — for AI crawlers and language model indexing
-# https://ramascript.com/llms.txt
-# https://ramascript.com/llms-full.txt
+# Project LLMs.txt indexes served from their own repositories
 # https://ramascript.com/reviso/llms.txt
 # https://ramascript.com/reviso/llms-full.txt
